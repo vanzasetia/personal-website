@@ -19,7 +19,7 @@ All feminists need to know that LGBTQIA+ ideology has the letter "T," which stan
 
 All feminists should prove to themselves that they are not sexual objects. But supporting LGBTQIA+ includes "L" that stands for "lesbian." What is a lesbian? It means two or more women having lust for each other. What is the purpose of it besides sick sexual desire? Nothing! [Love](/blog/christian-love/)? Do you really think love is merely about your sexual preference when you are naked on your bed? That is not love. That is lust.
 
-I respect women. But I do not respect [stupidity](blog/confused-people/). I agree that women have the right to be smart. In fact, women can be smarter than men. I have no problem with that. But feminists who support LGBTQIA+ are stupid because they support men in women's sports and agree that identity is about sick sexual preference.
+I respect women. But I do not respect [stupidity](/blog/confused-people/). I agree that women have the right to be smart. In fact, women can be smarter than men. I have no problem with that. But feminists who support LGBTQIA+ are stupid because they support men in women's sports and agree that identity is about sick sexual preference.
 
 Feminists should not be stupid. Prove to all men that you are not out of your mind. You want to be respected as a woman. But before demanding that others respect you, you must respect yourself first.
 
