@@ -1370,15 +1370,10 @@ a.badge:hover {
 }
 
 .hero h1 {
-  font-size: var(--hero-h1-font-size, calc(var(--size-step-10) * 1.25));
+  font-size: var(--hero-h1-font-size, calc(var(--size-step-8)));
   letter-spacing: var(--hero-h1-letter-spacing, -0.035ch);
   line-height: var(--hero-h1-line-height, var(--leading-flat));
   word-spacing: var(--hero-h1-word-spacing, -0.015ch);
-}
-
-.hero__description {
-  font-size: var(--size-step-2);
-  max-width: var(--measure-m);
 }
 
 .hero .wrapper[data-wrapper-type="inner"] {
