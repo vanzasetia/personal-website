@@ -22,7 +22,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 -->
 
-![Go again. Help new web developers never surrender without drama. I am showing you how I think and do things. By Vanza Setia.](./src/images/social-share.png)
+![Vanza Setia. A little corner to fight ignorance in society. I am showing you how I think and do things. By Vanza Setia.](./src/images/social-share.png)
 
 # Vanza Setia's Website
 
