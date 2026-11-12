@@ -1,4 +1,4 @@
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" version="2.0">
+<rss xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:slash="http://purl.org/rss/1.0/modules/slash/" version="2.0">
   <channel>
     <title>{{ title }}</title>
     <language>en-us</language>
@@ -16,7 +16,7 @@
       <dc:creator>{{ blog.data.author.name }}</dc:creator>
       <pubDate>{{ blog.date | dateToRfc822 }}</pubDate>
       <guid isPermaLink="true">{{ absoluteBlogUrl }}</guid>
-      <media:thumbnail url="{{ site.url }}/images/social-share.png" />
+      <media:thumbnail url="{{ site.url }}/images/social-share.png" width="2800" height="1466" />
       <description>{{ blog.content | renderTransforms(blog.data.page, site.url) }}{% if blog.data.author.url %}&lt;p&gt;&lt;a href=&quot;{{ blog.data.author.url }}&quot;&gt;Check it out&lt;/a&gt;.&lt;/p&gt;{% endif %}</description>
     </item>
     {% endfor %}
