@@ -23,7 +23,7 @@ But I want to refute about her statements:
 
 We all need to know that many [web developers](https://medium.com/@zamarrowski/css-is-broken-5138773e17a5) believe that CSS is broken because of [global styling](https://benlorantfy.medium.com/avoid-global-styles-3992a759f616).
 
-They are surprised that when you use the `button` element selector, it styles all the `button` elements on all HTML pages. What do you think? That is surprising to me because they are so stupid that such a selector creates a strong emotional reaction.
+They are surprised that when they use the `button` element selector, it styles all the `button` elements on all HTML pages. What do you think? That is surprising to me because they are so stupid that such a selector creates a strong emotional reaction. How do they not know that every HTML element with `class="button"` is affected by all CSS declarations within the `.button` selector? Ridiculous!
 
 They also love styled-components. This means every component has its own styling, and each component does not share the same styling as the other, which is impossible anyway. It denies CSS inheritance, one of the most important features of CSS.
 
