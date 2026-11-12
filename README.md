@@ -26,7 +26,7 @@ SOFTWARE.
 
 # Vanza Setia's Website
 
-I help new web developers build great websites on their own without going through tutorial hell and experiencing the blank page
+I educate people about many things, including web development.
 
 In the past, I used Windows Terminal with Command Prompt in Windows 10 to develop the website. The source code worked well with this setup. (I am neither endorsing Windows Terminal nor Command Prompt nor Windows 10.)
 
