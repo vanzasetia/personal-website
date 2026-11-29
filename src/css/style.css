@@ -1448,16 +1448,6 @@ a.badge:hover {
   text-wrap: pretty;
 }
 
-.articles[data-articles-type="best"] .wrapper[data-wrapper-type="inner"] {
-  background-color: var(--color-body-background-highlight);
-  color: var(--color-body-text);
-}
-
-.articles[data-articles-type="best"] .articles__author {
-  color: var(--color-accent);
-  font-weight: 700;
-}
-
 .articles[data-articles-page="home"] {
   --grid-column-gap: var(--space-2xs);
   --grid-row-gap: var(--space-2xs);

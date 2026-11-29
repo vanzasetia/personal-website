@@ -1,7 +1,6 @@
 ---
 layout: layouts/base.njk
 description: I help new web developers build great websites on their own without going through tutorial hell and experiencing the blank page syndrome.
-numberOfBestBlogsToShow: 6
 numberOfLatestBlogsToShow: 4
 copyright:
   year: 2024, 2025, 2026
@@ -48,49 +47,6 @@ copyright:
     <div class="wrapper">
       <div class="wrapper" data-wrapper-type="inner">
         <p><span>One birth, one life, one death</span></p>
-      </div>
-    </div>
-  </div>
-  <div class="articles" data-articles-page="home" data-articles-type="best">
-    <div class="wrapper">
-      <div class="wrapper" data-wrapper-type="inner">
-        <div class="flow box">
-          <h2 class="articles__headline">Best articles</h2>
-        </div>
-        {% set blogList = collections.best | blogSliceFilter(-1 *
-        numberOfBestBlogsToShow) %}
-        <ul class="articles__list grid" role="list">
-          {% for blog in blogList | reverse %}
-          <li class="articles__item box cluster">
-            <div class="flow flow-space-2xs">
-              <p>
-                <span class="articles__author"
-                  >{{ blog.data.author.name }}</span
-                >
-                <em>wrote</em>
-              </p>
-              <h3 class="articles__title">
-                <a href="{{ blog.url }}"
-                  >{{ blog.data.title | titleCaseFilter }}</a
-                >
-              </h3>
-              {% set publishedDate = blog.date %}
-              <p>
-                <time datetime="{{ publishedDate | htmlDateFilter }}"
-                  >{{ publishedDate | blogDateFilter }}</time
-                >
-              </p>
-              {% if blog.data.description %} {% markdown %}{{
-              blog.data.description }}{% endmarkdown %} {% endif %}
-            </div>
-            <p>
-              {% set category = blog.data.tags[1] %} {% set tagUrl
-              %}/category/{{ category | slugify }}/{% endset %}
-              <a href="{{ tagUrl }}" class="badge">{{ category }}</a>
-            </p>
-          </li>
-          {% endfor %}
-        </ul>
       </div>
     </div>
   </div>
