@@ -72,19 +72,34 @@ SOFTWARE.
     <div class="wrapper" data-wrapper-type="inner">
       <div class="prose__article flow">
         {{ content | safe }}
-        <a href="mailto:{{ site.email }}" class="button">
-          Share your thoughts
-          <svg
-            width="24"
-            height="24"
-            viewBox="0 0 24 24"
-            aria-hidden="true"
-            focusable="false"
-            fill="currentColor"
-          >
-            <use href="#arrow-up-right"></use>
-          </svg>
-        </a>
+        <div class="cluster">
+          <a href="{{ site.googleform }}" class="button">
+            Anonymous comment (Google Form)
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+              fill="currentColor"
+            >
+              <use href="#arrow-up-right"></use>
+            </svg>
+          </a>
+          <a href="mailto:{{ site.email }}" class="button">
+            Share your thoughts (Email)
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+              fill="currentColor"
+            >
+              <use href="#arrow-up-right"></use>
+            </svg>
+          </a>
+        </div>
       </div>
     </div>
   </div>
