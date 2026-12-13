@@ -22,32 +22,27 @@
  * SOFTWARE.
  */
 
-import pluginRss from "@11ty/eleventy-plugin-rss";
 import { EleventyHtmlBasePlugin } from "@11ty/eleventy";
 import eleventyNavigationPlugin from "@11ty/eleventy-navigation";
-import { CSSConfig } from "./src/plugins/css.js";
+import pluginRss from "@11ty/eleventy-plugin-rss";
 import eleventyAutoCacheBuster from "eleventy-auto-cache-buster";
-
-import markdownLibrary from "./src/libraries/markdown.js";
-
-import titleCaseFilter from "./src/filters/title-case.js";
-import blogDateFilter from "./src/filters/blog-date.js";
-import htmlDateFilter from "./src/filters/html-date.js";
-import schemaDateFilter from "./src/filters/schema-date.js";
-import blogSliceFilter from "./src/filters/blog-slice.js";
-import filteredTagFilter from "./src/filters/filtered-tag.js";
-import getKeysFilter from "./src/filters/get-keys.js";
-import shuffleFilter from "./src/filters/shuffle.js";
-import timeToReadFilter from "./src/filters/time-to-read.js";
-import collectionStatsFilter from "./src/filters/collection-stats.js";
-
-import markdown from "./src/shortcodes/markdown.js";
-
-import minifyHTML from "./src/transformers/minify-html.js";
-
-import sort from "./src/collections/sort.js";
 import latest from "./src/collections/latest.js";
 import smartWebsite from "./src/collections/smart-website.js";
+import sort from "./src/collections/sort.js";
+import blogDateFilter from "./src/filters/blog-date.js";
+import blogSliceFilter from "./src/filters/blog-slice.js";
+import collectionStatsFilter from "./src/filters/collection-stats.js";
+import filteredTagFilter from "./src/filters/filtered-tag.js";
+import getKeysFilter from "./src/filters/get-keys.js";
+import htmlDateFilter from "./src/filters/html-date.js";
+import schemaDateFilter from "./src/filters/schema-date.js";
+import shuffleFilter from "./src/filters/shuffle.js";
+import timeToReadFilter from "./src/filters/time-to-read.js";
+import titleCaseFilter from "./src/filters/title-case.js";
+import markdownLibrary from "./src/libraries/markdown.js";
+import { CSSConfig } from "./src/plugins/css.js";
+import markdown from "./src/shortcodes/markdown.js";
+import minifyHTML from "./src/transformers/minify-html.js";
 
 export default async function (config) {
   config.addPassthroughCopy("./src/favicons");

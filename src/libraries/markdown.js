@@ -22,16 +22,16 @@
  * SOFTWARE.
  */
 
+import slugify from "@sindresorhus/slugify";
 import markdownIt from "markdown-it";
 import markdownItAnchor from "markdown-it-anchor";
-import markdownItKbd from "markdown-it-kbd";
+import markdownItAttrs from "markdown-it-attrs";
 import markdownItContainer from "markdown-it-container";
 import markdownItFootnote from "markdown-it-footnote";
-import markdownItAttrs from "markdown-it-attrs";
-import markdownItVideo from "./markdown-it-video.js";
+import markdownItKbd from "markdown-it-kbd";
 import markdownItMark from "markdown-it-mark";
 import markdownItSup from "markdown-it-sup";
-import slugify from "@sindresorhus/slugify";
+import markdownItVideo from "./markdown-it-video.js";
 
 const image =
   markdownIt().renderer.rules.image ||
@@ -74,14 +74,14 @@ const rules = {
     "<ol>\n",
   footnote_block_close: () => "</section></ol>",
   footnote_anchor: (tokens, idx, options, env, slf) => {
-    let id = slf.rules.footnote_anchor_name(tokens, idx, options, env, slf);
+    const id = slf.rules.footnote_anchor_name(tokens, idx, options, env, slf);
 
     if (tokens[idx].meta.subId > 0) refid += `:${tokens[idx].meta.subId}`;
 
     return ` <a href="#fnref${id}">Back to reference ${id}</a>`;
   },
   footnote_open: (tokens, idx, options, env, slf) => {
-    let id = slf.rules.footnote_anchor_name(tokens, idx, options, env, slf);
+    const id = slf.rules.footnote_anchor_name(tokens, idx, options, env, slf);
 
     if (tokens[idx].meta.subId > 0) refid += `:${tokens[idx].meta.subId}`;
 

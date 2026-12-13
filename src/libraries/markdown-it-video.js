@@ -64,8 +64,8 @@ function videoEmbed(md, options) {
       videoID = "";
     }
 
-    let serviceStart = oldPos + 2;
-    let serviceEnd = md.helpers.parseLinkLabel(state, oldPos + 1, false);
+    const serviceStart = oldPos + 2;
+    const serviceEnd = md.helpers.parseLinkLabel(state, oldPos + 1, false);
 
     //
     // We found the end of the link, and know for a fact it's a valid link;

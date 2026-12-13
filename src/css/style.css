@@ -452,7 +452,7 @@ svg {
 
 iframe,
 video {
-  aspect-ratio: 16/9;
+  aspect-ratio: 16 / 9;
   display: block;
   height: auto;
   width: 100%;
@@ -580,7 +580,6 @@ blockquote:not([class]) {
   border-inline-start: var(--stroke-weight-medium) solid var(--color-primary);
   font-style: italic;
   margin-inline: 0;
-  padding: 0;
   padding: var(--global-blockquote-padding);
   padding-block-start: calc(var(--global-blockquote-padding) * 2);
   position: relative;
@@ -666,7 +665,6 @@ thead th {
   font-weight: 700;
   letter-spacing: normal;
   line-height: var(--leading-normal);
-  padding: var(--gutter);
   padding: 0.4em;
   text-align: left;
 }
@@ -721,11 +719,6 @@ hr {
   height: 1px;
   margin: var(--hr-block-space, var(--space-m-l)) 0;
   padding: 0;
-}
-
-input:disabled,
-label input:disabled + * {
-  cursor: not-allowed;
 }
 
 textarea:not([rows]) {
@@ -1143,7 +1136,8 @@ a.badge:hover {
   border-width: var(--box-border-width, var(--stroke-weight-light));
   outline-color: var(--box-border-color, transparent);
   outline-offset: calc(
-    var(--box-border-width, var(--stroke-weight-light)) * -1
+    var(--box-border-width, var(--stroke-weight-light)) *
+    -1
   );
   outline-style: var(--box-border-style, solid);
   outline-width: var(--box-border-width, var(--stroke-weight-light));
@@ -1177,9 +1171,9 @@ a.badge:hover {
   column-gap: var(--grid-column-gap, var(--space-s-m));
   display: grid;
   grid-template-columns: repeat(
-    auto-fit,
-    minmax(min(var(--grid-columns-min-size, 30rem), 100%), 1fr)
-  );
+      auto-fit,
+      minmax(min(var(--grid-columns-min-size, 30rem), 100%), 1fr)
+    );
   justify-content: var(--grid-justify-content, flex-start);
   row-gap: var(--grid-row-gap, var(--space-s-m));
 }
