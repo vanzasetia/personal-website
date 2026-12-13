@@ -6,6 +6,7 @@
     "selector-class-pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*(__[a-z][a-z0-9]*)?(--[a-z][a-z0-9]*)?$",
     "value-keyword-case": null,
     "declaration-block-no-redundant-longhand-properties": null,
-    "no-duplicate-selectors": [true, { "ignoreSelectors": ["input:disabled"] }]
+    "no-duplicate-selectors": [true, { "ignoreSelectors": ["input:disabled"] }],
+    "custom-property-empty-line-before": null
   }
 }

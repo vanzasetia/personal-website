@@ -115,7 +115,22 @@
   /* Step 10: 51.9571px → 195.5777px */
   --size-step-10: clamp(3.2473rem, 0.2552rem + 14.9605vi, 12.2236rem);
 
-  /* Colors */
+  /* Primitive Palette */
+  --color-primary: #ff0;
+  --color-primary-glare: #ffff4d;
+  --color-secondary: #55185d;
+  --color-secondary-glare: #8f269d;
+  --color-secondary-bright: #ff42ff;
+  --color-tertiary: #c80000;
+  --color-tertiary-glare: #f00;
+  --color-dark-shade: #000;
+  --color-dark: #121212;
+  --color-dark-glare: #1f1f1f;
+  --color-dark-bright: #212121;
+  --color-light: #fff;
+  --color-light-shade: #565656;
+
+  /* Semantic Surface & Role Tokens */
 
   /*
   NAMING CONVENTION FOR LOCAL COLORS
@@ -131,23 +146,11 @@
     color: var(--color-link-text);
   }
   */
-  --color-primary: #ff0;
-  --color-primary-glare: #ffff4d;
-  --color-secondary: #55185d;
-  --color-secondary-glare: #8f269d;
-  --color-secondary-bright: #ff42ff;
-  --color-tertiary: #c80000;
-  --color-tertiary-glare: #f00;
-  --color-dark-shade: #000;
-  --color-dark: #121212;
-  --color-dark-glare: #1f1f1f;
-  --color-dark-bright: #212121;
-  --color-light: #fff;
-  --color-light-shade: #565656;
   --color-accent: var(--color-primary);
   --color-body-background: var(--color-dark);
   --color-body-background-highlight: var(--color-dark-glare);
   --color-body-text: var(--color-light);
+
   --global-color-abbr-text: currentColor;
   --global-color-focus-ring: var(--color-body-text);
   --global-color-table-border: var(--color-body-text);
@@ -167,19 +170,21 @@
     --color-aria-current-text,
     var(--color-body-text)
   );
+
   --color-pre-background: var(--color-dark-glare);
   --color-pre-text: var(--color-light);
   --color-pre-border-block: var(--color-accent);
   --color-pre-scrollbar-background: var(--color-pre-text);
   --color-pre-scrollbar-scroll: var(--color-dark);
 
-  /* Typography */
+  /* Typography & Measure */
   --kerning: -0.015em;
   --leading-normal: 1.5;
   --leading-slim: 1.2;
   --leading-soft: 1.1;
   --leading-flat: 1;
   --leading-mini: 0.8;
+
   --font-serif:
     "Georgia Pro", Georgia, Superclarendon, "Bookman Old Style", "URW Bookman",
     "URW Bookman L", serif;
@@ -193,14 +198,19 @@
     -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
     sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
   --font-base: var(--font-sans-serif);
+
   --measure-xs: 20ch;
   --measure-s: 35ch;
   --measure-m: 45ch;
   --measure-l: 65ch;
+
   --stroke-weight-light: 1px;
   --stroke-weight-medium: 3px;
   --stroke-weight-heavy: 10px;
   --stroke: var(--stroke-weight-light) solid var(--color-body-text);
+  --border-radius-xs: 0.15em;
+  --transition-timing-function-ease-snappy: cubic-bezier(0.2, 0, 0, 1);
+  --transition-duration-fast: 160ms;
 
   /*
   GLOBAL STYLE
@@ -224,9 +234,11 @@
   --global-list-padding-inline-start: var(--list-padding-inline-start, 2ch);
   --global-list-flow: var(--list-flow, 0.5em);
   --global-figure-margin: var(--figure-margin, 0);
+
   --gutter: var(--space-xs);
   --wrapper-max-width: 1350px;
 
+  color-scheme: dark;
   font-variant-alternates: styleset(disambiguation);
   text-size-adjust: none;
 }
@@ -280,7 +292,7 @@
   outline-width: var(--width-focus-ring, var(--global-width-focus-ring));
 }
 
-@supports selector(: focus-visible) {
+@supports selector(:focus-visible) {
   :focus {
     outline: none;
   }
@@ -334,8 +346,12 @@ html:focus-within {
 }
 
 ol[role="list"],
-ul[role="list"] {
+ul[role="list"],
+[role="list"][class],
+[role="tablist"] {
   list-style: none;
+  margin-block-end: 0;
+  padding: 0;
 }
 
 body {
@@ -428,10 +444,6 @@ img[src*=".svg"] {
   width: 100%;
 }
 
-picture {
-  width: max-content;
-}
-
 svg {
   fill: currentColor;
   flex-shrink: 0;
@@ -488,21 +500,19 @@ samp {
 
 code {
   background-color: var(--color-body-background-highlight);
-  border-radius: 0.2em;
+  border-radius: var(--border-radius-xs);
   color: var(--color-accent);
   padding-block: 0.1em;
   padding-inline: 0.3em;
 }
 
 kbd {
-  border: 0.05rem solid currentColor;
-  border-radius: 0.1em;
-  box-shadow:
-    0.06rem 0.06rem 0 currentColor,
-    0.08rem 0.08rem 0 currentColor;
+  border: var(--stroke);
+  border-radius: var(--border-radius-xs);
+  box-shadow: 0.08rem 0.08rem 0 currentColor;
   font-size: 0.85em;
-  padding-block: 0.01em;
-  padding-inline: 0.5em;
+  padding-block: 0.2em;
+  padding-inline: 0.45em;
   text-box-edge: cap alphabetic;
   text-box-trim: trim-start;
 }
@@ -652,7 +662,7 @@ table {
 
 thead th {
   background-color: var(--color-body-background-highlight);
-  font-size: var(--step-0);
+  font-size: var(--size-step-0);
   font-weight: 700;
   letter-spacing: normal;
   line-height: var(--leading-normal);
@@ -758,7 +768,7 @@ form > * + * {
 }
 
 label {
-  font-size: var(--step-1);
+  font-size: var(--size-step-1);
   font-weight: 400;
   letter-spacing: var(--kerning);
   line-height: var(--leading-normal);
@@ -826,13 +836,6 @@ details[open] summary {
 mark {
   background-color: var(--color-accent);
   color: var(--color-body-background);
-}
-
-[role="list"][class],
-[role="tablist"] {
-  list-style: none;
-  margin-block-end: 0;
-  padding: 0;
 }
 
 [class] {
@@ -981,13 +984,13 @@ mark {
 }
 
 .button:active {
-  top: 3px;
+  transform: translateY(2px);
 }
 
 .button[data-button-layout="call-to-action"] {
   --cluster-justify-content: space-between;
   --cluster-align-items: center;
-  --cluster-flex-wrap: no-wrap;
+  --cluster-flex-wrap: nowrap;
   --button-display: block;
   --button-padding-block: var(--space-m);
   --button-padding-inline: var(--space-m);
@@ -1015,7 +1018,7 @@ mark {
 .button[data-button-layout-variant="navigation"] {
   --cluster-justify-content: space-between;
   --cluster-align-items: center;
-  --cluster-flex-wrap: no-wrap;
+  --cluster-flex-wrap: nowrap;
   --button-display: block;
   --button-padding-block: var(--space-m);
   --button-padding-inline: var(--space-m);
@@ -1140,10 +1143,10 @@ a.badge:hover {
   border-width: var(--box-border-width, var(--stroke-weight-light));
   outline-color: var(--box-border-color, transparent);
   outline-offset: calc(
-    var(--box-border-width, var(--storke-weight-light)) * -1
+    var(--box-border-width, var(--stroke-weight-light)) * -1
   );
   outline-style: var(--box-border-style, solid);
-  outline-width: var(--box-border-width, var(--storke-weight-light));
+  outline-width: var(--box-border-width, var(--stroke-weight-light));
   padding-block: var(--box-padding-block, var(--space-s-m));
   padding-inline: var(--box-padding-inline, var(--space-s-m));
 }
