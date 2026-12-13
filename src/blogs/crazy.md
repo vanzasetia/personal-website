@@ -2,7 +2,7 @@
 # Copyright (c) Vanza Setia
 # SPDX-License-Identifier: CC-BY-ND-4.0
 title: Read this before you go crazy
-description: "**Warning: Reader discretion is advised. This article contains disturbing content.**"
+description: "Warning: Reader discretion is advised. This article contains disturbing content."
 date: 2025-05-17
 tags: stupidity
 copyright:

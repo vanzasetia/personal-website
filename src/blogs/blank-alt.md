@@ -2,7 +2,7 @@
 # Copyright (c) Vanza Setia
 # SPDX-License-Identifier: CC-BY-ND-4.0
 title: Alternative text for decorative images must be empty
-description: At first, you may feel tempted to fill the `alt` attribute with some text. But you have to change that before it becomes a bad habit.
+description: At first, you may feel tempted to fill the alt attribute with some text. But you have to change that before it becomes a bad habit.
 date: 2026-06-18
 tags:
  - a11y

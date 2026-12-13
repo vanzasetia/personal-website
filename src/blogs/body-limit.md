@@ -2,7 +2,7 @@
 # Copyright (c) Vanza Setia
 # SPDX-License-Identifier: CC-BY-ND-4.0
 title: Do not limit your body
-description: Of course, I am talking about the HTML `body` element.
+description: Of course, I am talking about the HTML body element.
 date: 2026-06-18
 tags:
  - a11y

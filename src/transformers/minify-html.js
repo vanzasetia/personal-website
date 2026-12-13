@@ -22,15 +22,17 @@
  * SOFTWARE.
  */
 
-import htmlMinifier from "html-minifier";
+import { Buffer } from "node:buffer";
+import minifyHtml from "@minify-html/node";
 
 export default function (content, filePath) {
-  if (filePath.endsWith(".html")) {
-    let minified = htmlMinifier.minify(content, {
-      removeComments: true,
-      collapseWhitespace: true
+  if (filePath && filePath.endsWith(".html")) {
+    return minifyHtml.minify(Buffer.from(content), {
+      keep_comments: false,
+      keep_closing_tags: true,
+      minify_css: true,
+      minify_js: true
     });
-    return minified;
   }
   return content;
 }
