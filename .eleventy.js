@@ -57,9 +57,8 @@ export default async function (config) {
 
   config.addPlugin(pluginRss);
   config.addPlugin(EleventyHtmlBasePlugin);
-  config.addPlugin(eleventyNavigationPlugin);
   config.addPlugin(CSSConfig);
-  config.addPlugin(eleventyAutoCacheBuster);
+  config.addPlugin(eleventyNavigationPlugin);
 
   config.setLibrary("md", markdownLibrary);
 
@@ -76,13 +75,16 @@ export default async function (config) {
 
   config.addPairedShortcode("markdown", markdown);
 
-  config.addTransform("minifyHTML", minifyHTML);
-
   config.addCollection("sort", sort);
   config.addCollection("latest", latest);
   config.addCollection("smart-website", smartWebsite);
 
   config.setQuietMode(true);
+
+  if (process.env.ELEVENTY_RUN_MODE === "build") {
+    config.addTransform("minifyHTML", minifyHTML);
+    config.addPlugin(eleventyAutoCacheBuster);
+  }
 }
 
 export const config = {
