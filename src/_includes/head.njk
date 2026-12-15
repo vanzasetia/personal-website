@@ -17,6 +17,16 @@
     crossorigin="anonymous"
   />
   <link rel="stylesheet" href="/style.css" />
+  <script>
+    fetch("https://vanzasetia.xyz/ping", {
+      method: "POST",
+      keepalive: true,
+      body: JSON.stringify({
+        url: window.location.pathname,
+        ref: document.referrer
+      })
+    });
+  </script>
   <link
     rel="alternate"
     href="/feed.xml"

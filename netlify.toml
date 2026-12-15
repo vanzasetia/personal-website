@@ -1,6 +1,7 @@
 [build]
 	publish = "_site"
 	command = "npm run build"
+	functions = "/.netlify/functions/"
 
 [[redirects]]
 	from = "/bio/"
@@ -19,3 +20,8 @@
 	to = "/about/"
 	status = 301
 	force = true
+
+[[redirects]]
+	from = "/ping"
+	to = "/.netlify/functions/test"
+	status = 200
