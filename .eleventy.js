@@ -53,7 +53,7 @@ export default async function (config) {
 
   config.setServerPassthroughCopyBehavior("passthrough");
 
-  config.addWatchTarget("./src/css/style.css");
+  config.addBundle("css");
 
   config.addPlugin(pluginRss);
   config.addPlugin(EleventyHtmlBasePlugin);
@@ -82,8 +82,8 @@ export default async function (config) {
   config.setQuietMode(true);
 
   if (process.env.ELEVENTY_RUN_MODE === "build") {
-    config.addTransform("minifyHTML", minifyHTML);
     config.addPlugin(eleventyAutoCacheBuster);
+    config.addTransform("minifyHTML", minifyHTML);
   }
 }
 

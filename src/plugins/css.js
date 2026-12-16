@@ -16,7 +16,7 @@ export const CSSConfig = (config) => {
       }
       return async () => {
         const { code } = transform({
-          filename: "style.css",
+          filename: inputPath,
           code: Buffer.from(_inputContent),
           minify: true
         });
