@@ -1728,11 +1728,11 @@ a.badge:hover {
   text-align: center;
 }
 
-section[aria-labelledby="footnotes"] {
+.footnotes {
   font-size: var(--size-step-0);
 }
 
-section[aria-labelledby="footnotes"] h2 {
+.footnotes h2 {
   font-family: var(--font-monospace);
   font-size: var(--size-step-0);
   font-weight: 400;

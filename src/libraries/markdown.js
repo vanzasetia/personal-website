@@ -69,10 +69,10 @@ const rules = {
   },
   footnote_block_open: () =>
     "<hr>\n" +
-    '<section aria-labelledby="footnotes">\n' +
+    '<div class="footnotes">\n' +
     '<h2 id ="footnotes">Footnotes</h2>\n' +
     "<ol>\n",
-  footnote_block_close: () => "</section></ol>",
+  footnote_block_close: () => "</div></ol>",
   footnote_anchor: (tokens, idx, options, env, slf) => {
     const id = slf.rules.footnote_anchor_name(tokens, idx, options, env, slf);
 
