@@ -1,0 +1,27 @@
+---
+layout: layouts/extension.njk
+title: Opinions
+eleventyNavigation:
+  key: Opinions
+  order: 7
+---
+
+<div class="title">
+  <div class="wrapper">
+    <div class="wrapper" data-wrapper-type="inner">
+      <h1>{{ title | titleCaseFilter }}</h1>
+    </div>
+  </div>
+</div>
+<div class="opinions prose" data-prose-type="blog" data-prose-body-size="bigger">
+  <div class="wrapper">
+    <div class="wrapper" data-wrapper-type="inner">
+      <ol class="prose__article flow flow-space-m-l" role="list">
+        {% for opinion in collections.opinions %}
+          {% include "opinion/item.njk" %}
+        {% endfor %}
+      </ol>
+    </div>
+  </div>
+</div>
+

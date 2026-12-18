@@ -2,6 +2,7 @@
 layout: layouts/base.njk
 description: I help new web developers build great websites on their own without going through tutorial hell and experiencing the blank page syndrome.
 numberOfLatestBlogsToShow: 4
+numberOfLatestOpinionsToShow: 4
 copyright:
   year: 2024, 2025, 2026
 ---
@@ -50,6 +51,35 @@ copyright:
       </div>
     </div>
   </div>
+  <div class="opinions" data-opinions-page="home">
+    <div class="wrapper">
+      <div class="wrapper" data-wrapper-type="inner">
+        <div class="flow">
+          <div class="opinions__title cluster">
+            <h2>Opinions</h2>
+            <a href="/opinions/" class="button" data-button-color="light">
+              Read all opinions
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <use href="#arrow-up-right"></use>
+              </svg>
+            </a>
+          </div>
+          <ol class="flow flow-space-m-l" role="list">
+            {% for opinion in collections.opinions | arraySliceFilter(-1 *
+          numberOfLatestOpinionsToShow) %}
+              {% include "opinion/item.njk" %}
+            {% endfor %}
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
   <div class="articles" data-articles-page="home">
     <div class="wrapper">
       <div class="wrapper" data-wrapper-type="inner">
@@ -70,7 +100,7 @@ copyright:
             </a>
           </p>
         </div>
-        {% set blogList = collections.latest | blogSliceFilter(-1 *
+        {% set blogList = collections.latest | arraySliceFilter(-1 *
         numberOfLatestBlogsToShow) %}
         <ol class="articles__list grid" role="list" reversed>
           {% include "blog/list.njk" %}

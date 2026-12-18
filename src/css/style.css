@@ -1694,6 +1694,59 @@ a.badge:hover {
   font-weight: 700;
 }
 
+.opinions[data-opinions-page="home"] {
+  font-size: var(--size-step-1);
+}
+
+.opinions[data-opinions-page="home"] h2 {
+  font-size: var(--size-step-6);
+}
+
+.opinions[data-opinions-page="home"] li > p {
+  max-width: var(--measure-l);
+}
+
+.opinions .wrapper[data-wrapper-type="inner"] {
+  max-width: var(--measure-l);
+}
+
+.opinions[data-opinions-page="home"] .wrapper[data-wrapper-type="inner"] {
+  max-width: none;
+}
+
+.opinions li {
+  position: relative;
+  background: var(--color-body-background-highlight);
+}
+
+.opinions__title {
+  --cluster-justify-content: space-between;
+  --cluster-align-items: center;
+}
+
+.opinions__meta {
+  --cluster-justify-content: space-between;
+  --cluster-align-items: center;
+  margin-block-start: var(--space-l-xl);
+  padding-block-start: var(--gutter);
+  border-block-start: var(--stroke);
+}
+
+.opinions__link-page {
+  font-weight: 600;
+  text-decoration-color: transparent;
+  color: var(--color-primary);
+}
+
+.opinions__link-page::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+}
+
 .footer {
   margin-block-start: var(--space-xl);
 }

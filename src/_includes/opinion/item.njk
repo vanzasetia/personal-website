@@ -1,0 +1,11 @@
+<li class="box flow">
+  {{ opinion.content | safe }}
+  <div class="opinions__meta cluster">
+    <time datetime="{{ opinion.data.date  | htmlDateFilter }}">
+      {{ opinion.data.date | blogDateFilter }}
+    </time>
+    <a href="{{ opinion.url }}" class="opinions__link-page">
+      <code>#{{ opinion.fileSlug }}-{{ opinion.data.date.toISOString().slice(0, 10) }}</code>
+    </a>
+  </div>
+</li>

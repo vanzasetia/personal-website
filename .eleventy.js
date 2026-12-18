@@ -27,10 +27,11 @@ import eleventyNavigationPlugin from "@11ty/eleventy-navigation";
 import pluginRss from "@11ty/eleventy-plugin-rss";
 import eleventyAutoCacheBuster from "eleventy-auto-cache-buster";
 import latest from "./src/collections/latest.js";
+import opinions from "./src/collections/opinion.js";
 import smartWebsite from "./src/collections/smart-website.js";
 import sort from "./src/collections/sort.js";
+import arraySliceFilter from "./src/filters/array-slice.js";
 import blogDateFilter from "./src/filters/blog-date.js";
-import blogSliceFilter from "./src/filters/blog-slice.js";
 import collectionStatsFilter from "./src/filters/collection-stats.js";
 import filteredTagFilter from "./src/filters/filtered-tag.js";
 import getKeysFilter from "./src/filters/get-keys.js";
@@ -66,7 +67,7 @@ export default async function (config) {
   config.addFilter("blogDateFilter", blogDateFilter);
   config.addFilter("htmlDateFilter", htmlDateFilter);
   config.addFilter("schemaDateFilter", schemaDateFilter);
-  config.addFilter("blogSliceFilter", blogSliceFilter);
+  config.addFilter("arraySliceFilter", arraySliceFilter);
   config.addFilter("filteredTagFilter", filteredTagFilter);
   config.addFilter("getKeysFilter", getKeysFilter);
   config.addFilter("shuffleFilter", shuffleFilter);
@@ -78,6 +79,7 @@ export default async function (config) {
   config.addCollection("sort", sort);
   config.addCollection("latest", latest);
   config.addCollection("smart-website", smartWebsite);
+  config.addCollection("opinions", opinions);
 
   config.setQuietMode(true);
 

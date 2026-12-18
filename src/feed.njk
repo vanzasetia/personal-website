@@ -31,5 +31,5 @@ copyright:
 numberOfLatestBlogsToShow: 5
 ---
 <?xml version="1.0" encoding="utf-8"?>
-{% set blogs = collections.blog | blogSliceFilter(-1 * numberOfLatestBlogsToShow) %}
+{% set blogs = collections.blog | arraySliceFilter(-1 * numberOfLatestBlogsToShow) %}
 {% include "rss.njk" %}

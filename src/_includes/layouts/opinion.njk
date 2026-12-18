@@ -1,0 +1,31 @@
+---
+layout: layouts/extension.njk
+---
+
+<div class="title">
+  <div class="wrapper">
+    <div class="wrapper" data-wrapper-type="inner">
+      <div class="flow">
+        <h1>{{ title | titleCaseFilter }}</h1>
+        <div class="title__meta cluster">
+          <p>
+            {% set publishedDate = page.date %}
+            <time datetime="{{ publishedDate | htmlDateFilter }}"
+              >{{ publishedDate | blogDateFilter }}</time
+            >
+            #{{ page.fileSlug }}
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="prose" data-prose-type="blog" data-prose-body-size="bigger">
+  <div class="wrapper">
+    <div class="wrapper" data-wrapper-type="inner">
+      <div class="prose__article flow">
+        {{ content | safe }}
+      </div>
+    </div>
+  </div>
+</div>

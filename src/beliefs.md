@@ -6,7 +6,7 @@ title: Beliefs
 description: I have seen so many people promoting silly statements, such as "trans rights are human rights." They proudly announce their strange pronouns. Why don't I find Christians fighting against those madness? Rebuke them!
 eleventyNavigation:
   key: Beliefs
-  order: 5
+  order: 4
 copyright:
   year: 2026
 ---
@@ -30,7 +30,7 @@ Here are some key points that I believe and do:
 1. [Apple’s Liquid Glass](https://www.youtube.com/watch?v=jGztGfRujSE) does not have enough contrast sometimes. I do not have an Apple device. It is very expensive.
 1. Hypertext Markup Language (HTML) is not easy. Syntactically, it is easy. Other than that, it can be hard and tricky.
 1. Understanding web accessibility reveals how to write correct and good HTML code. Otherwise, valid syntax becomes the only guideline.
-1. I support President Trump. I agree with 95% of what he has done for his country. Now I am sure that Democrats do not love me because I do not support the gender fallacy or LGBTQIA+.
+1. I support Donald J. Trump, but I am very disappointed with him.
 1. I support Ukraine. The war between Russia and Ukraine is really bad because both are Christian countries.
 1. I support freedom of speech. If we all have it, we can *respectfully* express our disagreement honestly without any fear.
 1. I condemn Pope Leo XIV because he [set up a dedicated Muslim prayer room at the Vatican Apostolic Library](https://www.gbnews.com/news/world/vatican-muslim-prayer-room-library). Do you think St. Peter would allow such thing? I agree with [Mother Miriam](https://www.youtube.com/watch?v=rWtk4-1_q18) because she is aligned with the Bible.

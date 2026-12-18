@@ -6,7 +6,7 @@ title: Support
 description: Support an independent author and web developer to spread knowledge for everybody who is willing to learn and get better.
 eleventyNavigation:
   key: Support
-  order: 6
+  order: 5
 copyright:
   year: 2026
 ---
