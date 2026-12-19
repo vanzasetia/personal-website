@@ -17,7 +17,7 @@ eleventyNavigation:
   <div class="wrapper">
     <div class="wrapper" data-wrapper-type="inner">
       <ol class="prose__article flow flow-space-m-l" role="list">
-        {% for opinion in collections.opinions %}
+        {% for opinion in collections.opinions | reverse %}
           {% include "opinion/item.njk" %}
         {% endfor %}
       </ol>

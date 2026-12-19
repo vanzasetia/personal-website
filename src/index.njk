@@ -71,7 +71,7 @@ copyright:
             </a>
           </div>
           <ol class="flow flow-space-m-l" role="list">
-            {% for opinion in collections.opinions | arraySliceFilter(numberOfLatestOpinionsToShow) %}
+            {% for opinion in collections.opinions | reverse | arraySliceFilter(numberOfLatestOpinionsToShow) %}
               {% include "opinion/item.njk" %}
             {% endfor %}
           </ol>

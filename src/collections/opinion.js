@@ -24,8 +24,5 @@
 
 export default function (collection) {
   const opinions = collection.getFilteredByGlob(["./src/opinions/*.md"]);
-  const sortedOpinions = opinions.sort((a, b) => {
-    return b.fileSlug.localeCompare(a.fileSlug);
-  });
-  return sortedOpinions;
+  return opinions;
 }
