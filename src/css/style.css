@@ -1709,7 +1709,7 @@ a.badge:hover {
   font-size: var(--size-step-6);
 }
 
-.opinions[data-opinions-page="home"] li > p {
+.opinions[data-opinions-page="home"] .opinions__item > p {
   max-width: var(--measure-l);
 }
 
@@ -1721,7 +1721,7 @@ a.badge:hover {
   max-width: none;
 }
 
-.opinions li {
+.opinions__item {
   --box-border-color: var(--color-light-shade);
   position: relative;
   background: var(--color-body-background-highlight);
@@ -1753,6 +1753,11 @@ a.badge:hover {
   right: 0;
   left: 0;
   bottom: 0;
+}
+
+.opinions nav ul {
+  list-style: none;
+  padding: 0;
 }
 
 .footer {

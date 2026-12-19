@@ -1,9 +1,15 @@
 ---
 layout: layouts/extension.njk
 title: Opinions
+pagination:
+  data: collections.opinions
+  size: 10
+  reverse: true
+  alias: opinions
 eleventyNavigation:
   key: Opinions
   order: 7
+permalink: "opinions/{% if pagination.pageNumber >= 1 %}{{ pagination.pageNumber + 1}}/{% endif %}index.html"
 ---
 
 <div class="title">
@@ -16,11 +22,36 @@ eleventyNavigation:
 <div class="opinions prose" data-prose-type="blog" data-prose-body-size="bigger">
   <div class="wrapper">
     <div class="wrapper" data-wrapper-type="inner">
-      <ol class="prose__article flow flow-space-m-l" role="list">
-        {% for opinion in collections.opinions | reverse %}
-          {% include "opinion/item.njk" %}
-        {% endfor %}
-      </ol>
+      <div class="flow">
+        <ol class="prose__article flow flow-space-m-l" role="list">
+          {% for opinion in opinions %}
+            {% include "opinion/item.njk" %}
+          {% endfor %}
+        </ol>
+        {% if collections.opinions.length > pagination.size %}
+          <nav aria-label="More Opinions">
+            <ul class="cluster">
+              {% if pagination.href.previous %}
+               <li>
+                <span aria-hidden="true">≪</span>
+                <a href="{{ pagination.href.previous}}">Previous</a>
+              </li>
+               <li><a href="{{ pagination.href.first }}">First</a></li>
+              {% endif %}
+              <li>
+                <p>Page {{ pagination.pageNumber + 1 }}/{{ pagination.pages.length }}</p>
+              </li>
+              {% if pagination.href.next %}
+                <li><a href="{{ pagination.href.last }}">Last</a></li>
+                <li>
+                  <a href="{{ pagination.href.next}}">Next</a>
+                  <span aria-hidden="true">≫</span>
+                </li>
+              {% endif %}
+            </ul>
+          </nav>
+        {% endif %}
+      </div>
     </div>
   </div>
 </div>
