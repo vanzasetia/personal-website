@@ -1593,21 +1593,28 @@ a.badge:hover {
   text-wrap: balance;
 }
 
-.statistics__number {
-  font-size: var(--size-step-6);
+.statistics dd {
+  font-size: var(--size-step-5);
   font-weight: 700;
 }
 
-.statistics ul {
-  border-block-end: 1px solid var(--color-body-text);
+.statistics .cluster {
+  --cluster-flex-wrap: nowrap;
+  --cluster-justify-content: space-between;
+  --cluster-align-items: center;
 }
 
-.statistics li.cluster {
-  --cluster-flex-direction: column;
-  --cluster-column-gap: 0;
-  --cluster-row-gap: 0;
+.statistics dl > * {
+  padding-block: var(--gutter);
+}
 
-  text-align: center;
+.statistics dt {
+  font-weight: 400;
+  font-size: var(--size-step-1);
+}
+
+.statistics dl > * + * {
+  border-block-start: var(--stroke-weight-light) solid var(--color-light-shade);
 }
 
 .accomplishments h3 {

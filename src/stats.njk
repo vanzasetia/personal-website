@@ -10,6 +10,7 @@ copyright:
 
 {% set blogStats = collections.blog | collectionStatsFilter %}
 {% set peopleStats = collections.people | collectionStatsFilter %}
+{% set opinionsStats = collections.opinions | collectionStatsFilter %}
 
 <div class="title">
   <div class="wrapper">
@@ -21,26 +22,32 @@ copyright:
 <div class="statistics">
   <div class="wrapper">
     <div class="wrapper" data-wrapper-type="inner">
-      <ul class="flexible" role="list" data-flexible-type="line">
-        <li class="cluster" data-cluster-center="center">
-          <span class="statistics__number">{{ blogStats.totalItems }} </span>
-          articles
-        </li>
-        <li class="cluster" data-cluster-center="center">
-          approximately
-          <span class="statistics__number">{{ blogStats.totalWords }} </span>
-          words from all articles
-        </li>
-        <li class="cluster" data-cluster-center="center">
-          <span class="statistics__number">{{ peopleStats.totalItems }} </span>
-          comments
-        </li>
-        <li class="cluster" data-cluster-center="center">
-          approximately
-          <span class="statistics__number">{{ peopleStats.totalWords }} </span>
-          words from all comments
-        </li>
-      </ul>
+      <dl>
+        <div class="cluster">
+          <dt>Articles</dt>
+          <dd>{{ blogStats.totalItems }}</dd>
+        </div>
+        <div class="cluster">
+          <dt>Words in all articles</dt>
+          <dd>~{{ blogStats.totalWords }}</dd>
+        </div>
+        <div class="cluster">
+          <dt>Comments</dt>
+          <dd>{{ peopleStats.totalItems }}</dd>
+        </div>
+        <div class="cluster">
+          <dt>Words in all comments</dt>
+          <dd>~{{ peopleStats.totalWords }}</dd>
+        </div>
+        <div class="cluster">
+          <dt>Opinions</dt>
+          <dd>{{ opinionsStats.totalItems }}</dd>
+        </div>
+        <div class="cluster">
+          <dt>Words in all opinions</dt>
+          <dd>~{{ opinionsStats.totalWords }}</dd>
+        </div>
+      </dl>
     </div>
   </div>
 </div>
