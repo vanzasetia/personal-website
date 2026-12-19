@@ -1715,6 +1715,7 @@ a.badge:hover {
 }
 
 .opinions li {
+  --box-border-color: var(--color-light-shade);
   position: relative;
   background: var(--color-body-background-highlight);
 }
@@ -1729,7 +1730,7 @@ a.badge:hover {
   --cluster-align-items: center;
   margin-block-start: var(--space-l-xl);
   padding-block-start: var(--gutter);
-  border-block-start: var(--stroke);
+  border-block-start: var(--stroke-weight-light) solid var(--color-light-shade);
 }
 
 .opinions__link-page {
