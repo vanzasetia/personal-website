@@ -3,10 +3,10 @@ title: Learn web development in a better way
 description: There are many ways for you to go to Rome. That is true. But some ways are better than others. I will tell you some of the better ways to learn web development.
 date: 2026-06-17
 tags:
- - mind
- - html
- - css
- - javascript
+  - mind
+  - html
+  - css
+  - javascript
 copyright:
   year: 2026
 ---
@@ -21,7 +21,7 @@ I was writing HTML using the ancient technique without CSS. Let me tell you that
 
 ## You do not want to make people suffer
 
-Web accessibility means you make your website work for *most* people on the internet. It also means you make your website accessible to search engine bots and probably AI crawlers, but this is **optional**. The most important thing is that **your website is accessible to humans.**
+Web accessibility means you make your website work for _most_ people on the internet. It also means you make your website accessible to search engine bots and probably AI crawlers, but this is **optional**. The most important thing is that **your website is accessible to humans.**
 
 The aim of learning web accessibility is to know what is right and wrong. Otherwise, you only have the code syntax as valid code. Valid code is for the computer, and an accessible web interface is for humans.
 
@@ -38,7 +38,7 @@ When you are writing in a programming language, you should follow the naming con
 
 If you make a custom HTML element, follow the existing HTML for the name. For example, you should write `<my-container>`. You should not write `<MyContainer>` or `<My-Container>`. HTML allows inconsistency throughout your codebase—such as having `<p>` (a lowercase "p") and `<P>` (an uppercase "P"). But you must be consistent. I have never known a web developer who gets hired by writing an inconsistent code style.
 
-For CSS, your custom properties—or informally known as *variables*—follow the existing CSS custom properties naming convention. It uses snake-case. For example, write `--color-primary`. Do not write `--colorPrimary`. But you can argue that CSS itself is not consistent because it allows keywords such as `currentColor`. But you should not follow it. Be consistent. Also, those camelCase keywords are for the values, not the CSS properties.
+For CSS, your custom properties—or informally known as _variables_—follow the existing CSS custom properties naming convention. It uses snake-case. For example, write `--color-primary`. Do not write `--colorPrimary`. But you can argue that CSS itself is not consistent because it allows keywords such as `currentColor`. But you should not follow it. Be consistent. Also, those camelCase keywords are for the values, not the CSS properties.
 
 For JavaScript, your variable names, function names, and all other names should follow the existing JavaScript naming conventions. For example, you should write `makeAmericaGreatAgain()`. You should not have `MAKEAMERICAGREATAGAIN()` because JavaScript functions are based on camelCase, such as `querySelector()` and `addEventListener()`. But using camelCase is limited to a certain extent. For JavaScript `class` names, use PascalCase. For JavaScript constant variables, use uppercase letters. Just follow JavaScript ways to write JavaScript.
 
@@ -66,7 +66,7 @@ Most beginner developers write real code as quickly as the fake teachers on YouT
 
 I am not saying that all those so-called expert web developers have bad intentions. They might not even know about pseudocode. But if they know, they are certainly telling you half of the truth. Simply, they lie to you.
 
-Pseudocode is fake code. You can write it however you like. I watched a YouTube video, [*Introduction to Programming and Computer Science - Full Course*](https://www.youtube.com/watch?v=zOjov-2OZ0E). It clearly explains the basics of programming principles. It also explains pseudocode.
+Pseudocode is fake code. You can write it however you like. I watched a YouTube video, [_Introduction to Programming and Computer Science - Full Course_](https://www.youtube.com/watch?v=zOjov-2OZ0E). It clearly explains the basics of programming principles. It also explains pseudocode.
 
 The purpose of pseudocode is to give you a guideline on what real code will look like. Of course, small projects do not get lots of benefits. But if you work on a big project, you are better off having a structure of your code in your mind and writing it in a way that you can understand. You can even make a mind map to have a big picture of how your code will look.
 
@@ -89,9 +89,9 @@ If you have the freedom to design a website, think about how you or other web de
 
 Beginners often make a project. Then, they forget about it. They rarely develop it. They think that making lots of projects makes them a web developer.
 
-Well, the name of the profession is "web developer." It is not "web builder." A web developer's job is to ensure that the website can be *developed further.* If your mindset is to build a website and forget about it, you will certainly forget about it. Then, when you want to develop it again, you feel strange. Your code is hard to understand even by yourself—the original author. Even worse, if someone else takes the project, they will not be happy with your code.
+Well, the name of the profession is "web developer." It is not "web builder." A web developer's job is to ensure that the website can be _developed further._ If your mindset is to build a website and forget about it, you will certainly forget about it. Then, when you want to develop it again, you feel strange. Your code is hard to understand even by yourself—the original author. Even worse, if someone else takes the project, they will not be happy with your code.
 
-Have the right mindset. You are *developing*. You *develop* a website. The website may not always be maintained by you. Make sure you are doing your best to make it easy for the next developer to study your codebase.
+Have the right mindset. You are _developing_. You _develop_ a website. The website may not always be maintained by you. Make sure you are doing your best to make it easy for the next developer to study your codebase.
 
 Prefer verbosity for clarity over brevity. For example, I prefer reading an `if...else` statement over using the [conditional (ternary) operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_operator).
 
@@ -99,9 +99,9 @@ Prefer verbosity for clarity over brevity. For example, I prefer reading an `if.
 /* I like this */
 
 if (hasMoney) {
-  useMoneyWisely();
+  useMoneyWisely();
 } else {
-  work();
+  work();
 }
 
 /* I do not like this */

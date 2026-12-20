@@ -5,9 +5,9 @@ title: Do not limit your body
 description: Of course, I am talking about the HTML body element.
 date: 2026-06-18
 tags:
- - a11y
- - html
- - css
+  - a11y
+  - html
+  - css
 copyright:
   year: 2026
 ---

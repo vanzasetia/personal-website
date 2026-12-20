@@ -83,7 +83,7 @@ Besides low-quality content issues, [blogs can change anytime the author wants](
 
 In general, blog posts are not recommended by scholars to support your claim or your thesis statements.
 
-You may argue that you do not read blogs for academic purposes. But schools or universities have a huge impact on how people evaluate blogs. Readers like you are very rare. If teachers say that blogs are not good, people will take that information as undebatable truth. But you are reading *this* despite the negative perception of blogs.
+You may argue that you do not read blogs for academic purposes. But schools or universities have a huge impact on how people evaluate blogs. Readers like you are very rare. If teachers say that blogs are not good, people will take that information as undebatable truth. But you are reading _this_ despite the negative perception of blogs.
 
 I have never met people who trust a blog to get tips for their medication. Although travel blogs can be useful, people do not take blogs as something serious. As a result, most people just think that blogs are not trustworthy.
 
@@ -101,7 +101,7 @@ But Bradley Taunt, I believe, cares about his readers despite labelling his post
 
 Another blogger, Kev Quirk. He admits that he has a tendency to say that he enjoys writing "because of the negative connotations blogging has with the general public." What are those negative connotations? You tell me.
 
-> When people ask me about my hobbies, I tend to say *"I enjoy writing"* rather than *"I have a blog."* And I think that's because of the negative connotations blogging has with the general public.
+> When people ask me about my hobbies, I tend to say _"I enjoy writing"_ rather than _"I have a blog."_ And I think that's because of the negative connotations blogging has with the general public.
 >
 > —[Who knows that you blog?](https://kevquirk.com/who-knows-that-you-blog), Kev Quirk
 
@@ -143,4 +143,4 @@ When a book author claims to be [a philosopher](/category/philosophy/), get read
 
 I think you get my points. I hope that you stop blindly trusting whatever a book tells you, and you stop believing that all blogs are unreliable.
 
-At least, *this one* is a reliable source, right?
+At least, _this one_ is a reliable source, right?

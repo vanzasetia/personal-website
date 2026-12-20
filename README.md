@@ -44,7 +44,7 @@ Second, install all the packages.
 npm install
 ```
 
-Third, setup Husky to [lint](https://en.wikipedia.org/wiki/Lint_(software)) the code before making a Git commit.
+Third, setup Husky to [lint](<https://en.wikipedia.org/wiki/Lint_(software)>) the code before making a Git commit.
 
 ```bash
 npm run prepare

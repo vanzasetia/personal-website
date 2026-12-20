@@ -5,8 +5,8 @@ title: The HTML section element is useless
 description: Fifteen years ago, web developers had no idea how to use the HTML section element. Now is no different. I argue that it can not be used in any context and should be deprecated as soon as possible.
 date: 2026-11-28
 tags:
- - a11y
- - html
+  - a11y
+  - html
 copyright:
   year: 2026
 ---
@@ -61,7 +61,7 @@ This means a generic container element and a generic section are two different t
 
 The question we should all ask is simple: **what are the differences between a generic container element and a generic section?** Nobody knows the answer.
 
-Do you know why nobody knows the answer? Nobody knows because a generic container element and a generic section are the *same* thing. Very simple!
+Do you know why nobody knows the answer? Nobody knows because a generic container element and a generic section are the _same_ thing. Very simple!
 
 Additionally, isn't that the `div` element already taking the role of representing a generic section element? It has no semantic meaning. This means it will not do anything funny that can mess up the accessibility of a document.
 
@@ -73,7 +73,7 @@ Do you understand the meaning of the above quotation? It means the `section` ele
 
 But if the `section` element is not only for styling purposes when its role is a generic section, what should it be used for? Nobody knows the answer.
 
-I am just getting started here. Yet we can not find a concrete reason to use the `section` element, and the specification just confuses us with the idea that a generic container element is not the same as a generic section when both are, in fact, *generic* and have no semantic meaning at all.
+I am just getting started here. Yet we can not find a concrete reason to use the `section` element, and the specification just confuses us with the idea that a generic container element is not the same as a generic section when both are, in fact, _generic_ and have no semantic meaning at all.
 
 ## Assessing what experts say
 
@@ -108,11 +108,7 @@ Even if we use the `section` element with the heading elements, we gain nothing 
 He then mentions that the `section` element has its place in Smashing Magazine's article structure: the quick summary.
 
 ```html
-<section aria-label="quick summary">
-
- Summary text
-
-</section>
+<section aria-label="quick summary">Summary text</section>
 ```
 
 The problem with that code snippet is that using [the `aria-label` attribute](/blog/aria-label-human/) means the label is not visually visible. But I understand that Smashing Magazine has a visible label that uses the CSS pseudo-element. Using the CSS pseudo-element to show some text content means it is not available in the accessibility tree of the document. So, with a CSS pseudo-element as a visible label and the `aria-label` for the accessible name, all users are covered, right?
@@ -152,7 +148,7 @@ We know that the `section` element is a generic section. The `div` element is al
 
 I have to disagree with Scott's statement here because I have never heard someone say that because another developer uses the `section` elements, they feel grateful because they can understand the structure of the web page much faster than a document that uses the `div` elements with classes.
 
-If developers understand the structure of a document more quickly because of the use of the `section` elements, the question we should ask is, "How much *more quickly* do those developers understand a document with the `section` elements than those without them?"
+If developers understand the structure of a document more quickly because of the use of the `section` elements, the question we should ask is, "How much _more quickly_ do those developers understand a document with the `section` elements than those without them?"
 
 If the result is significant, what makes the `section` better than the `div` with classes? I really want to know because I do not see any difference in understanding the following structure:
 
@@ -221,7 +217,7 @@ As a side note, developers understand the `div` element better than the `section
 We all can use the `div` element anywhere inside the `body` element and there is no requirement where we need to use the HTML heading elements or to label it with an ARIA attribute. This means
 
 - the `div` element is very useful and is very easy to understand; and
-- the `section` element is *not* generic, but it is generic anyway and requires us to use a heading element or label it with an ARIA attribute when, in fact, a heading element is enough, and we do not need to use the `section` element.
+- the `section` element is _not_ generic, but it is generic anyway and requires us to use a heading element or label it with an ARIA attribute when, in fact, a heading element is enough, and we do not need to use the `section` element.
 
 [Developers on Reddit](https://www.reddit.com/r/HTML/comments/1cla9wn/what_is_the_purpose_of_section/) has no answer at all to the following question:
 

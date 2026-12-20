@@ -5,8 +5,8 @@ title: How to boot into Windows 10 after removing Linux Mint
 description: Removing the Linux Mint's partition through Windows 10 Disk Management causes users to get stuck at GRUB. This guide attempts to solve the issue without using any terminal at all.
 date: 2026-09-04
 tags:
- - "windows 10"
- - linux
+  - "windows 10"
+  - linux
 copyright:
   year: 2026
 banner: false

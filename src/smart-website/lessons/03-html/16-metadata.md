@@ -82,18 +82,18 @@ I really recommend having an RSS feed if you are a writer or a blogger.
 The following HTML code snippet gives you what you need to have a great social media link preview to your website:
 
 ```html
-<meta property="og:site_name" content="">
-<meta property="og:title" content="">
-<meta property="og:type" content="website">
-<meta property="og:url" content="">
-<meta name="twitter:card" content="summary_large_image">
-<meta property="og:image" content="">
-<meta name="twitter:image" content="">
-<meta property="og:image:alt" content="">
-<meta name="twitter:image:alt" content="">
-<meta name="description" content="">
-<meta name="twitter:description" content="">
-<meta property="og:description" content="">
+<meta property="og:site_name" content="" />
+<meta property="og:title" content="" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="og:image" content="" />
+<meta name="twitter:image" content="" />
+<meta property="og:image:alt" content="" />
+<meta name="twitter:image:alt" content="" />
+<meta name="description" content="" />
+<meta name="twitter:description" content="" />
+<meta property="og:description" content="" />
 ```
 
 I use [Meta Tags](https://metatags.io/) to preview each link preview from each major social media platform.

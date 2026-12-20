@@ -5,8 +5,8 @@ title: The HTML heading one is essential
 description: I have a few words about it so that you can be a good front-end web developer at using the element without any confusion.
 date: 2026-02-15
 tags:
- - html
- - a11y
+  - html
+  - a11y
 ---
 
 There must be one `<h1>` element on every page of your website. You must not have two of them. Having two HTML heading one elements is like having two titles for a story. A story should only have one title. If it has more than one title, the writer is abnormal.

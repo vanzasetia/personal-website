@@ -5,8 +5,8 @@ title: A link hover effect that confuses some users
 description: Removing the underline as a hover effect for links can confuse your mobile users.
 date: 2024-12-31
 tags:
- - a11y
- - css
+  - a11y
+  - css
 copyright:
   year: 2024, 2025
 ---

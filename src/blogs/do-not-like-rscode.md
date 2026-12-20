@@ -41,7 +41,7 @@ I use [Linux Mint 22.3](https://linuxmint.com/). I use [VSCodium](https://vscodi
 
 RSCode, before I tried it, I thought it was going to be the replacement for VSCodium. But I had a bad experience when I tried VectorCraft, a Rust-cloned app made by AI agents. That experience kept my expectations of RSCode in check.
 
-I use RSCode  version 1.150.0.1.
+I use RSCode version 1.150.0.1.
 
 ```txt
 Version: 1.150.0.1

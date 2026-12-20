@@ -4,8 +4,8 @@
 title: 2024 in less than 365 words
 date: 2024-12-31
 tags:
- - diary
- - motivation
+  - diary
+  - motivation
 copyright:
   year: 2024
 ---

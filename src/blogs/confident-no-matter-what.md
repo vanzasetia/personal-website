@@ -5,9 +5,9 @@ title: How to be confident no matter what happens
 description: After watching some YouTube videos about being confident in all situations, I finally understand something important. Now I am sharing that with you with absolute confidence.
 date: 2026-06-26
 tags:
- - mind
- - motivation
- - humor
+  - mind
+  - motivation
+  - humor
 copyright:
   year: 2026
 ---
@@ -16,7 +16,7 @@ You can be confident no matter what happens by being foolish. Then you realize t
 
 > I tried this in real life - now I'm unemployed, my girlfriend left me, my friends call me arrogant, but I'm still confident
 >
-> @intzeproduction99, a comment on a YouTube video, [*Secrets From Psychology That Make People Respect You*](https://www.youtube.com/watch?v=KmOAznOQX-g) by Charisma on Command
+> @intzeproduction99, a comment on a YouTube video, [_Secrets From Psychology That Make People Respect You_](https://www.youtube.com/watch?v=KmOAznOQX-g) by Charisma on Command
 
 You do not have to be confident all the time in all situations.
 
@@ -36,4 +36,4 @@ Stop giving yourself the pressure that you need to be confident no matter what. 
 
 > I was manspreading on the bus to act more confident and I ended up getting slapped again.
 >
-> @Matt-cl4mp, a comment on a YouTube video, [*Secrets From Psychology That Make People Respect You*](https://www.youtube.com/watch?v=KmOAznOQX-g) by Charisma on Command
+> @Matt-cl4mp, a comment on a YouTube video, [_Secrets From Psychology That Make People Respect You_](https://www.youtube.com/watch?v=KmOAznOQX-g) by Charisma on Command

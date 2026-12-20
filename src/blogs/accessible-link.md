@@ -5,13 +5,13 @@ title: Some accessible links do not need an underline
 description: The most annoying part about web development is its flexibility. Rarely are things wrong or bad. In the case of links, some links need underlines, and some don't. All depends on the context.
 date: 2026-06-22
 tags:
- - a11y
- - css
+  - a11y
+  - css
 copyright:
   year: 2026
 ---
 
-Links make the web great. Without them, the web will not be any different from plain text files. But some web developers make bad links. Some of those [links do not have the unique identifier](/blog/text-decoration/) that is *an underline*.
+Links make the web great. Without them, the web will not be any different from plain text files. But some web developers make bad links. Some of those [links do not have the unique identifier](/blog/text-decoration/) that is _an underline_.
 
 A link needs to be underlined. True! But I can not say that all links must have underlines, because users have gotten used to web patterns. One of the patterns is navigation links. If they do not have an underline, the users will know that they are links. Those links are okay without an underline.
 
@@ -28,5 +28,5 @@ In summary, there is no simple truth like, "All links must be underlined" or "Al
 To sum up:
 
 - Underline links if they are inside a block of text.
-- *All* links do not need to be underlined.
+- _All_ links do not need to be underlined.
 - Context matters very much.

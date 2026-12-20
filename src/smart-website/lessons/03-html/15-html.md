@@ -20,14 +20,14 @@ These are some guidelines about the most-used invisible elements:
 - Do not add `user-scalable=no` or `maximum-scale=1` in the meta viewport tag.
 - The meta charset tag is optional.
 
-According to Harry Roberts, an independent Consultant Web Performance Engineer from the United Kingdom (UK), in his talk *[Get Your Head Straight](https://redirect.invidious.io/watch?v=MHyAOZ45vnU)*, there is the best order of the elements inside the head tag for a fast-loading website. Here is the order derived from the original one:
+According to Harry Roberts, an independent Consultant Web Performance Engineer from the United Kingdom (UK), in his talk _[Get Your Head Straight](https://redirect.invidious.io/watch?v=MHyAOZ45vnU)_, there is the best order of the elements inside the head tag for a fast-loading website. Here is the order derived from the original one:
 
 1. meta viewport tag (`<meta name="viewport" content="width=device-width, initial-scale=1.0" />`);
 1. title tag;
 1. link tag for the stylesheet (`<link rel="stylesheet" href="FILE-PATH">`); and
 1. Search Engine Optimization (SEO) meta tags.
 
-The complete original list is available on *[Get Your Head Straight - Speaker Deck (slide number 39)](https://speakerdeck.com/csswizardry/get-your-head-straight?slide=39).*
+The complete original list is available on _[Get Your Head Straight - Speaker Deck (slide number 39)](https://speakerdeck.com/csswizardry/get-your-head-straight?slide=39)._
 
 Now, visible elements are all elements with a user-agent stylesheet inside the HTML body element.
 
@@ -40,11 +40,11 @@ These are some guidelines about the most-used visible elements:
 - Do not use uniform resource locator (URL) shortener dis-services. Be direct. Mark affiliate link.
 - The `<main>` element must exist on a page once.
 - [The blockquote element should not have the attribution](https://html.spec.whatwg.org/multipage/grouping-content.html#the-blockquote-element). Put the attribution below it.
-- The image element needs the HTML `width` and `height` attributes so that the browser creates a space that prevents the layout from jumping. Then, add `loading="lazy"` and `decoding="async"` to all image elements that will most likely not be visible when the users first visit the website. For example: `<img loading="lazy" decoding="async" src="/decorative.jpg" width="128" height="128" alt="">`. Learn more at *[Optimize Cumulative Layout Shift](https://web.dev/articles/optimize-cls)*.
+- The image element needs the HTML `width` and `height` attributes so that the browser creates a space that prevents the layout from jumping. Then, add `loading="lazy"` and `decoding="async"` to all image elements that will most likely not be visible when the users first visit the website. For example: `<img loading="lazy" decoding="async" src="/decorative.jpg" width="128" height="128" alt="">`. Learn more at _[Optimize Cumulative Layout Shift](https://web.dev/articles/optimize-cls)_.
 - The picture element should be used with care. The order of the source element must start from the largest image with the `min-width` `media` attribute (for example, `media="(min-width: 56.25em)"`). Then, move on to the smallest resolution image. Then, the fallback image uses the most supported file extension, such as PNG or JPG, and the lightest file size.
 - The `<div>` element is meaningless, but a useful element for presentation purposes. Do not adopt the "never use the div element" principle. That principle presumes that writing semantic HTML is equal to boycotting the `<div>` element. If all elements must have meaning, the page will be noisy for the screen reader users. Use the `<div>` element and the `<span>` element for presentation purposes.
 - The `<article>` and `<section>` elements are useless. They do not give any semantic meaning at all. They are almost the same as the `<div>` element. But if you use them for layout instead of `<div>` (like deep nesting), they probably make unnecessary noises for screen reader users. So do not use them at all.
 - Prevent your user from zooming on a mobile device. Do not add `user-scalable=no` or `maximum-scale=1` in the meta viewport tag.
 - Do not write "Image fails to load" for the image alternative text. Pay attention. The term "alternative text" means an alternative way to understand the image. The users know that the image fails to load because the browser will tell them. Do not repeat that information in the alternative text. Instead, describe the image if it contains information. Otherwise, leave it empty.
 
-Check the *[HTML Semantics and Accessibility Cheat Sheet](https://webaim.org/resources/htmlcheatsheet/)* on the WebAIM (Web Accessibility in Mind) website to understand the most common HTML elements.
+Check the _[HTML Semantics and Accessibility Cheat Sheet](https://webaim.org/resources/htmlcheatsheet/)_ on the WebAIM (Web Accessibility in Mind) website to understand the most common HTML elements.

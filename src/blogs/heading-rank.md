@@ -5,9 +5,9 @@ title: Heading rank is not about the level of importance of your content
 description: Heading rank refers to a hierarchy of headings, starting with heading one as the most important and heading six as the least important. But the concept of heading ranks is wrong and stupid.
 date: 2026-02-14
 tags:
- - html
- - a11y
- - mind
+  - html
+  - a11y
+  - mind
 copyright:
   year: 2026
 ---

@@ -6,7 +6,7 @@ title: Proper writing is good for non-native speakers
 
 Learn the basic grammar of the language you want to use for your writing on your website.
 
-English is a foreign language for some people. Non-native English people, including me, may have a hard time understanding what you say if you use many *slang* words. This is one example.
+English is a foreign language for some people. Non-native English people, including me, may have a hard time understanding what you say if you use many _slang_ words. This is one example.
 
 Then, make sure ambiguity does not exist. Every time you find one in your writing, fix it. For example, "I love young and old Christians" has two meanings:
 

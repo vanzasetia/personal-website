@@ -5,9 +5,9 @@ title: The ultimate guide to HTML headings
 description: This is an easy guide to follow to prevent you from making horrible mistakes.
 date: 2025-04-02
 tags:
- - guide
- - a11y
- - html
+  - guide
+  - a11y
+  - html
 copyright:
   year: 2025
 ---

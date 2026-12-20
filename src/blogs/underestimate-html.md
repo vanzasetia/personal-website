@@ -5,8 +5,8 @@ title: Underestimating HTML is bad
 description: Do not underestimate HTML. Many web developers write bad HTML markup, and there is a website documenting that.
 date: 2026-03-18
 tags:
- - mind
- - html
+  - mind
+  - html
 copyright:
   year: 2026
 ---

@@ -29,7 +29,7 @@ Even a pope can be a false teacher. Pope Francis is not a Christian. How do I kn
 
 **I am here only addressing Pope Francis.** No more, no less.
 
-I love Roman Catholic people. But sins are sins, and—*again*—I am here **specifically addressing Pope Francis.**
+I love Roman Catholic people. But sins are sins, and—_again_—I am here **specifically addressing Pope Francis.**
 
 ## Claiming to be holy
 

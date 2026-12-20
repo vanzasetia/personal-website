@@ -14,7 +14,7 @@ copyright:
 
 I always aim to make this website accessible to many people. But, I never want to make a website accessible to all people on the internet. That is impossible.
 
-The text on this website is only accessible to people who understand English. Those who do not understand English may not understand the information on this website. Also, automatic translator tools can cause miscommunication because they can not tell the author's intention. They can only switch phrases from one language to another language. They can not switch the *meaning of phrases* from one language to another language. They are language switchers—not translators.
+The text on this website is only accessible to people who understand English. Those who do not understand English may not understand the information on this website. Also, automatic translator tools can cause miscommunication because they can not tell the author's intention. They can only switch phrases from one language to another language. They can not switch the _meaning of phrases_ from one language to another language. They are language switchers—not translators.
 
 Additionally, **language always excludes people**. The words I use exclude people. For example, Islamic terrorists really hate me because I am a Christian—but I do not think they will visit this website anyway. Some people hate Christians. They might avoid visiting any website that promotes or teaches Christianity.
 

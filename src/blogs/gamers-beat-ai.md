@@ -15,7 +15,7 @@ When you play a game with multiple stages and you need to kill all the enemies t
 
 You can learn from the mistakes that you make. Then, you can create a better strategy to beat those enemies.
 
-Now, if you use that perspective when facing ChatGPT (or any LLMs), who is ultimately better? **You!** You can be better at programming than ChatGPT. ChatGPT is only good at being average, *sometimes*. It is not specifically good for anything. It will lose against humans in the end—just like gamers beat their enemies in a game.
+Now, if you use that perspective when facing ChatGPT (or any LLMs), who is ultimately better? **You!** You can be better at programming than ChatGPT. ChatGPT is only good at being average, _sometimes_. It is not specifically good for anything. It will lose against humans in the end—just like gamers beat their enemies in a game.
 
 Another thing. Some online games allow you to practice with AI. You can think of it as a chance to improve. You can fight with them until you feel you are ready to fight with other players, humans.
 

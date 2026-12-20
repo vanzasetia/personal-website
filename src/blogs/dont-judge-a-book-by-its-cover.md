@@ -5,8 +5,8 @@ title: Don't judge a book by its cover?
 description: Lots of people, including myself, love wise quotes. But we have a brain, and we should use it to filter which one is wisdom and which one is dumb. In this article, we evaluate the wisdom behind "don't judge a book by its cover."
 date: 2026-12-06
 tags:
- - mind
- - stupidity
+  - mind
+  - stupidity
 copyright:
   year: 2026
 ---
@@ -39,8 +39,7 @@ Next, I found the following blog post on the internet, and it says the following
 
 > Although I agree with this expression when it’s applied to people, or concepts, books seem to be an exception. Book covers are, after all, a form of marketing. They’re designed to be eye-catching, right? Should the consumer be discouraged from being drawn to good marketing?
 >
-> —[Why You Should Judge a Book by its Cover](https://library.cityofpaloalto.org/blogs/post/why-you-should-judge-a-book-by-its-cover/
-)
+> —[Why You Should Judge a Book by its Cover](https://library.cityofpaloalto.org/blogs/post/why-you-should-judge-a-book-by-its-cover/)
 
 By the way, who wrote that article? The blog post shows two names: Melisa_Abytesized_Librarian and Neha N. (Grade 9). Who wrote the article? Melisa or Neha? Strange website!
 
@@ -96,7 +95,7 @@ I agree that if we can do more, we should investigate deeper. However, when we h
 
 Furthermore, in most cases, we do not need to go so deep to know what the real character of a person is. A person who harms themselves with lots of so-called [body modifications](https://search.brave.com/images?q=body+modification&source=web) is mentally ill.
 
-To make this simple for you, what [you do in public](/blog/personal-websites-suicide-transgender/) is enough for others to make judgments because they do not need to understand and can not investigate *everything* about you.
+To make this simple for you, what [you do in public](/blog/personal-websites-suicide-transgender/) is enough for others to make judgments because they do not need to understand and can not investigate _everything_ about you.
 
 ## Understanding how Christians judge people
 
@@ -134,7 +133,7 @@ People judge you by
 
 Those are all the outward appearance that society nowadays consider as "good."
 
-I believe that the same people who believe that one should not judge a book by its cover *judge* people by their cover.
+I believe that the same people who believe that one should not judge a book by its cover _judge_ people by their cover.
 
 By the way, I found another blog post arguing that we should not judge a book by its cover with the following analogy:
 

@@ -5,8 +5,8 @@ title: The hgroup element is useless
 description: Have ever found yourself using the `hgroup` element? In most cases, it is useless and only complicates your HTML markup without significant benefits.
 date: 2026-11-11
 tags:
- - a11y
- - html
+  - a11y
+  - html
 copyright:
   year: 2026
 ---
@@ -17,9 +17,7 @@ We do not need to suffer by writing the following markup:
 
 ```html
 <hgroup role="group" aria-roledescription="Joe">
-  <h1>
-    I am an accessibility expert with 10 years of painful experience
-  </h1>
+  <h1>I am an accessibility expert with 10 years of painful experience</h1>
   <p aria-roledescription="subtitle">
     I have suffered, and yet I can not make a perfect website.
   </p>

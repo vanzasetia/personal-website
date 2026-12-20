@@ -5,8 +5,8 @@ title: The ultimate guide to using CSS custom properties easily
 description: Using the power of CSS custom properties does not need to be complicated. You can start now by doing the easy and simple things with them. Let me tell you how.
 date: 2026-06-17
 tags:
- - css
- - a11y
+  - css
+  - a11y
 copyright:
   year: 2026
 ---

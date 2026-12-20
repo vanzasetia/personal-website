@@ -13,7 +13,7 @@ copyright:
 
 There are three controversial HTML elements: the div, the section, and the article. Ignorant developers use the section and the article elements to avoid using the div elements. This is a wrong approach.
 
-The div element is meaningless. The section element is a bit meaningful. The article element is *probably* meaningful. Thus, too many div elements will not cause any screen readers to announce those elements. But too many article or section elements can *potentially* make lots of noise for screen reader users.
+The div element is meaningless. The section element is a bit meaningful. The article element is _probably_ meaningful. Thus, too many div elements will not cause any screen readers to announce those elements. But too many article or section elements can _potentially_ make lots of noise for screen reader users.
 
 Web Accessibility in Mind ([WebAIM](https://webaim.org/resources/htmlcheatsheet/)) states the following for the semantic meaning of both the article and section elements:
 
@@ -41,7 +41,7 @@ Additionally, Adrian Roselli—an incredible web accessibility expert—wrote a 
 
 > The Document Outline Algorithm is now gone from the WHATWG HTML specification.
 
-Moreover, Scott O'Hara—another awesome accessibility expert—wrote about [the section element](https://www.scottohara.me/blog/2021/07/16/section.html). The `<section>` markup is the same as `<div role="region">`. The section element has an implicit ARIA `role` attribute. Also, we need to programmatically label it to expose it to the screen readers. But do not use the section elements and label them. He stated if most elements are landmarks, users will have a hard time finding the *real* meaningful part of a website. We should not overuse semantic HTML elements or ARIA attributes.
+Moreover, Scott O'Hara—another awesome accessibility expert—wrote about [the section element](https://www.scottohara.me/blog/2021/07/16/section.html). The `<section>` markup is the same as `<div role="region">`. The section element has an implicit ARIA `role` attribute. Also, we need to programmatically label it to expose it to the screen readers. But do not use the section elements and label them. He stated if most elements are landmarks, users will have a hard time finding the _real_ meaningful part of a website. We should not overuse semantic HTML elements or ARIA attributes.
 
 For those reasons, I conclude that the section element is less meaningful than the article element. The section element is almost the same as the div element.
 

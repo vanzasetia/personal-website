@@ -17,7 +17,7 @@ Have you ever gotten stuck and tomorrow you figure out the solution?
 
 Yesterday, you felt the problem was very complicated. It made you feel pressured to solve it. You try. Try. Try. Try. But you are not making any meaningful progress. After a good night's sleep, you get the answer.
 
-What I really like about [that phenomenon](https://www.labvanced.com/content/research/en/blog/2024-11-incubation-effect-psychology/) is that almost every programmer has [experienced it](https://en.wikipedia.org/wiki/Incubation_(psychology)). Our experience may not be exactly the same. But there is a pattern: you can not solve the problem, but after taking a break, you solve it easily.
+What I really like about [that phenomenon](https://www.labvanced.com/content/research/en/blog/2024-11-incubation-effect-psychology/) is that almost every programmer has [experienced it](<https://en.wikipedia.org/wiki/Incubation_(psychology)>). Our experience may not be exactly the same. But there is a pattern: you can not solve the problem, but after taking a break, you solve it easily.
 
 We need to remember that when we are experiencing struggle, we are not the first to experience it, and we are not alone.
 

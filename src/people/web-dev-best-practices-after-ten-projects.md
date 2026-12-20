@@ -27,7 +27,7 @@ They are surprised that when they use the `button` element selector, it styles a
 
 They also love styled-components. This means every component has its own styling, and each component does not share the same styling as the other, which is impossible anyway. It denies CSS inheritance, one of the most important features of CSS.
 
-In Elsie's case, she uses the `.button` class selector. I do not understand how you can be surprised by something that you add to yourself. A class selector means that, by default, all HTML elements will not get the styling until you *manually write* the `class` attribute on the desired HTML elements. Do you think someone else wrote that for Elsie? I do not think so.
+In Elsie's case, she uses the `.button` class selector. I do not understand how you can be surprised by something that you add to yourself. A class selector means that, by default, all HTML elements will not get the styling until you _manually write_ the `class` attribute on the desired HTML elements. Do you think someone else wrote that for Elsie? I do not think so.
 
 If she works in a team and she thinks that when she makes changes to the `.button` styling, that is a communication problem. It is not a CSS problem.
 

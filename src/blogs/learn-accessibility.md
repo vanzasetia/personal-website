@@ -31,4 +31,4 @@ The points of learning web accessibility are
 - being creative by providing alternatives; and
 - being kind to others.
 
-Learn web accessibility and *be kind to your users*.
+Learn web accessibility and _be kind to your users_.

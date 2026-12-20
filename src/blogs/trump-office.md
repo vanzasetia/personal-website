@@ -4,8 +4,8 @@
 title: Trump is now in the office
 date: 2025-01-23
 tags:
- - politic
- - christianity
+  - politic
+  - christianity
 copyright:
   year: 2025
 ---

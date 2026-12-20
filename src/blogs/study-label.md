@@ -4,8 +4,8 @@
 title: '"Study" Label'
 date: 2025-02-17
 tags:
- - diary
- - mind
+  - diary
+  - mind
 copyright:
   year: 2025
 ---

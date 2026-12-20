@@ -5,8 +5,8 @@ title: Web developers should stand against thoughtlessness
 description: In the past, developing responsive websites was a nightmare. Now you can develop websites without writing any code at all. But one line of code can destroy your website's responsiveness. You shall not make such a mistake.
 date: 2026-10-20
 tags:
- - css
- - motivation
+  - css
+  - motivation
 copyright:
   year: 2026
 ---

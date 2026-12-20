@@ -5,8 +5,8 @@ title: Use HTML semantic markup first, probably
 description: You may have heard, 'Use semantic markup first.' I disagree. Use the right markup for the right job, and let me tell you that doing it is not always easy.
 date: 2026-06-20
 tags:
- - a11y
- - html
+  - a11y
+  - html
 copyright:
   year: 2026
 ---
@@ -19,16 +19,16 @@ I will write the following HTML markup:
 
 ```html
 <main>
-  <div class="card">
-    <img src="/images/qr-code.png" alt="QR code for vanzasetia.xyz" />
-    <h1>
- Get a free course to start developing your own amazing personal website
-    </h1>
-    <p>
- Scan the QR code to visit my website. I write various topics and help new
- developers without drama.
-    </p>
-  </div>
+  <div class="card">
+    <img src="/images/qr-code.png" alt="QR code for vanzasetia.xyz" />    
+    <h1>
+      Get a free course to start developing your own amazing personal website
+    </h1>
+    <p>
+      Scan the QR code to visit my website. I write various topics and help new
+      developers without drama.    
+    </p>
+  </div>
 </main>
 ```
 

@@ -5,8 +5,8 @@ title: One action
 description: One action is better than two actions. The more actions your users are required to do, the more code you need to write too—think about that.
 date: 2025-02-11
 tags:
- - a11y
- - design
+  - a11y
+  - design
 copyright:
   year: 2025
 ---

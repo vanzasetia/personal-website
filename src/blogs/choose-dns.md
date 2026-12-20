@@ -9,7 +9,7 @@ copyright:
   year: 2026
 ---
 
-Using the right public Domain Name System (DNS) servers is helpful because you can block nasty links. But I do not stick to one DNS provider. I keep changing my DNS providers whenever I want because I do not trust any of them with *all* my data.
+Using the right public Domain Name System (DNS) servers is helpful because you can block nasty links. But I do not stick to one DNS provider. I keep changing my DNS providers whenever I want because I do not trust any of them with _all_ my data.
 
 Here are the DNS providers that I have been using since 2021:
 

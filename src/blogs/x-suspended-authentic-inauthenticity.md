@@ -3,8 +3,8 @@ title: X has suspended thousands of authentic inauthenticity
 description: You are an inauthentic person because you behave inauthentically. Thus, you are an authentic person who behaves inauthentically. Me too!
 date: 2026-10-16
 tags:
- - humor
- - notice
+  - humor
+  - notice
 copyright:
   year: 2026
 banner: false

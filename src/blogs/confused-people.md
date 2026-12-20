@@ -22,7 +22,7 @@ Atheist people expose themselves when they try to destroy Christianity. They are
 
 But I do not hate atheist people. I do not hate them. As long as they do not insult Christ, I do not hate them. They can insult me, and I will learn to forgive them. But I will confront them if they insult my Lord, Jesus Christ.
 
-I feel sad because they live in confusion. *Actually*, I do not feel sad at all. They choose to live in that way. They can do whatever they want.
+I feel sad because they live in confusion. _Actually_, I do not feel sad at all. They choose to live in that way. They can do whatever they want.
 
 When they fight against wicked people, I will join them. I will join them to destroy the wicked people.
 

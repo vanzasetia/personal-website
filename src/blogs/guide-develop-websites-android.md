@@ -40,8 +40,8 @@ Now, I try using Acode again. I use Acode version 1.8.7 by the time I am updatin
 
 Here are my experiences when using Acode:
 
-- Acode has plugins. You can install Prettier on Acode. I try installing Prettier on my Acode. But, Prettier does not work. Then, I install *Vscode Dark (Editor Theme)*. It works. I like plugins because they open unlimited possibilities. Just be aware that some plugins may not be working.
-- Acode is customizable. You can customize your Acode including text's size, editor's font family, and many more. You can change the app theme and the editor theme. The app theme is the application's color. The editor theme is the code's color. I use *Ocean* for the app theme and *"Tomorrow Night Bright"* for the editor theme.
+- Acode has plugins. You can install Prettier on Acode. I try installing Prettier on my Acode. But, Prettier does not work. Then, I install _Vscode Dark (Editor Theme)_. It works. I like plugins because they open unlimited possibilities. Just be aware that some plugins may not be working.
+- Acode is customizable. You can customize your Acode including text's size, editor's font family, and many more. You can change the app theme and the editor theme. The app theme is the application's color. The editor theme is the code's color. I use _Ocean_ for the app theme and _"Tomorrow Night Bright"_ for the editor theme.
 - Acode provides handy keys. You have [[Ctrl]], [[Shift]], an undo button, and a redo button by default. You can do many things such as having many cursors by activating [[Ctrl]] and then selecting another line. You can paste a text from your clipboard by doing [[Ctrl]] + [[V]].
 - Acode does not restrict you. You can create your project anywhere in your Android storage.
 - Acode is a free/libre software (a software that respects your freedom). You can find the source code on Github, [deadlyjack/Acode](https://github.com/deadlyjack/Acode).
@@ -68,7 +68,7 @@ Users can not access the following directories:
 - the `Android/data/` directory and all subdirectories; and
 - the `Android/obb/` directory and all subdirectories.
 
-[Storage updates in Android 11  |  Android Developers](https://developer.android.com/about/versions/11/privacy/storage#file-access)
+[Storage updates in Android 11 | Android Developers](https://developer.android.com/about/versions/11/privacy/storage#file-access)
 :::
 
 You can try Spck without installing it by visiting [spck.io/workspace](https://spck.io/workspace). Then, create a new project and choose a template. If you want an empty project, choose the "No Framework" template.
@@ -77,7 +77,7 @@ Do not use Spck as your main code editor.
 
 ## Choose Termux as your terminal
 
-You need a terminal to do more interesting things. It allows you to use Git and *npm* (node package manager). Both are great tools to help you develop your website.
+You need a terminal to do more interesting things. It allows you to use Git and _npm_ (node package manager). Both are great tools to help you develop your website.
 
 The best terminal is Termux.
 
@@ -191,7 +191,7 @@ Then, create an `index.html` file:
 touch index.html
 ```
 
-You can create a folder named "test," get inside it, and create an `index.html` at the same by using an *and* operator (`&&`).
+You can create a folder named "test," get inside it, and create an `index.html` at the same by using an _and_ operator (`&&`).
 
 ```bash
 mkdir test && cd test && touch index.html
@@ -233,7 +233,7 @@ You can install both of them at the same time by executing:
 pkg install git node
 ```
 
-Keep in mind Git on Termux is the same as Git on any other desktop device. Knowing that you can learn using Git by following any tutorials on the internet. You do not need to specifically search for *"Git tutorials for Termux users."*
+Keep in mind Git on Termux is the same as Git on any other desktop device. Knowing that you can learn using Git by following any tutorials on the internet. You do not need to specifically search for _"Git tutorials for Termux users."_
 
 When a tutor talks about Microsoft Windows users, Mac users, and GNU/Linux users, remember the following things:
 
@@ -259,7 +259,7 @@ First, after you execute `git init` command without setting up a default branch,
 git config --global init.defaultBranch main
 ```
 
-Second, after you execute any Git command *except* `git init`, you will get a message:
+Second, after you execute any Git command _except_ `git init`, you will get a message:
 
 ```bash
 fatal: detected dubious ownership in repository at 'FILE-PATH'
@@ -296,7 +296,7 @@ A video tutorial to learn a bit about npm: [What is NPM, and why do we need it? 
 Your workflow to make a website with Acode and Termux is the following:
 
 1. Create a project on Acode: Make a folder. Create files. Write some code.
-1. View what you have done on Acode with live-server: Open Termux. Move to the folder of your *working directory* (a folder with an `index.html` file). Execute `live-server .` (with a dot at the end).
+1. View what you have done on Acode with live-server: Open Termux. Move to the folder of your _working directory_ (a folder with an `index.html` file). Execute `live-server .` (with a dot at the end).
 1. Make your working directory a git repository: Open Termux. Execute `git init`.
 1. Keep writing code until you are done.
 1. Upload your project to a remote repository (online Git repository): Open Termux. Stage all the changes that you have made. Create your first commit. Add a Git remote URL (Uniform Resource Locator). Push all the changes and files to your remote repository.
@@ -330,7 +330,7 @@ Visit [Vim Cheat Sheet](https://vim.rtorr.com/) to see all the lists of keys.
 
 I am going to tell you what you need to know to use Vim to add a description for your commit message. After you execute `git commit`, Git will open a Vim window.
 
-You can add your commit message by entering an insert mode. To do that, tap the [[I]] key (lowercase *i*). Then, you can start typing your Git message and its description. After that, you need to do the following:
+You can add your commit message by entering an insert mode. To do that, tap the [[I]] key (lowercase _i_). Then, you can start typing your Git message and its description. After that, you need to do the following:
 
 1. Enter command line mode: Tap [[ESC]] key that is provided by Termux.
 1. Safe your commit message: Type `:w` and execute it by tapping an enter key.

@@ -5,8 +5,8 @@ title: Feeling bored is completely normal
 description: "Many people want to feel excited and great all the time. They share what they have accomplished. They learn new cool stuff. But one day, they have to face the truth: feeling bored."
 date: 2026-06-28
 tags:
- - mind
- - motivation
+  - mind
+  - motivation
 copyright:
   year: 2026
 ---

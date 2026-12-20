@@ -14,7 +14,7 @@ I am a Christian. I follow God instead of human guidelines. If those non-binary 
 
 Also, those guidelines are more about respecting someone's bizarre sexual preference than being inclusive.
 
-Nonetheless, I agree to use "sibling" instead of "brother" or "sister" if what I say works for both male and female from the same parents. I agree to use "person" if gender does not matter in the context of what I write. I prefer writing "If *a person* is sick, *the person* needs to rest" instead of writing "If *he or she* is sick, *he or she* needs to rest."
+Nonetheless, I agree to use "sibling" instead of "brother" or "sister" if what I say works for both male and female from the same parents. I agree to use "person" if gender does not matter in the context of what I write. I prefer writing "If _a person_ is sick, _the person_ needs to rest" instead of writing "If _he or she_ is sick, _he or she_ needs to rest."
 
 Another idea of inclusive language is about addressing people's disability. For example, a non-inclusive way to write "blind people" is "[the] blinds." The term "blinds" to refer to people with vision lost focuses on the disability instead of the person. The better way to refer to people with that impairment is to use "blind people."
 

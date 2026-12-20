@@ -1136,8 +1136,7 @@ a.badge:hover {
   border-width: var(--box-border-width, var(--stroke-weight-light));
   outline-color: var(--box-border-color, transparent);
   outline-offset: calc(
-    var(--box-border-width, var(--stroke-weight-light)) *
-    -1
+    var(--box-border-width, var(--stroke-weight-light)) * -1
   );
   outline-style: var(--box-border-style, solid);
   outline-width: var(--box-border-width, var(--stroke-weight-light));
@@ -1171,9 +1170,9 @@ a.badge:hover {
   column-gap: var(--grid-column-gap, var(--space-s-m));
   display: grid;
   grid-template-columns: repeat(
-      auto-fit,
-      minmax(min(var(--grid-columns-min-size, 30rem), 100%), 1fr)
-    );
+    auto-fit,
+    minmax(min(var(--grid-columns-min-size, 30rem), 100%), 1fr)
+  );
   justify-content: var(--grid-justify-content, flex-start);
   row-gap: var(--grid-row-gap, var(--space-s-m));
 }

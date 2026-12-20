@@ -5,15 +5,14 @@ title: Destroying stupid logic from the anti-AI, woke people
 description: Many stupid people hate AI becuase it is a threat to humanity. Well, is it true?
 date: 2026-09-18
 tags:
- - artificial intelligence
- - mind
- - stupidity
+  - artificial intelligence
+  - mind
+  - stupidity
 copyright:
   year: 2026
 banner: false
 advert: false
 ---
-
 
 There have been so many idiots in the West believing that artificial intelligence (AI) should not exist because it brings more harm than good. They raise issues such as copyright issues, whether AI-generated content is considered stealing or not, environmental issues, and many other issues. But such issues are issues for narrow-minded Western people. I am not here to address those issues. I argue that despite all the issues, Western people should pursue the development of artificial intelligence regardless of the harms and develop safety measures for AI to minimize the harms.
 
@@ -21,7 +20,7 @@ First, we can not make AI disappear. We can not revert to a world where AI or la
 
 Should we say that a knife is evil because people can kill others with it? Should we erase the existence of all knives? Knives are useful. But they can be harmful if you use them to harm others. This means whether knives are useful or harmful depend on how people use them.
 
-Imagine Chinese people saying that artificial intelligence's development must be stopped or slowed down. Imagine Russians going on the street and protesting about AI. We can only find those people in Europe and in America. For sure, not all Europeans and Americans oppose AI. But why do *some* Europeans or Americans hate AI?
+Imagine Chinese people saying that artificial intelligence's development must be stopped or slowed down. Imagine Russians going on the street and protesting about AI. We can only find those people in Europe and in America. For sure, not all Europeans and Americans oppose AI. But why do _some_ Europeans or Americans hate AI?
 
 In the past, we imagined tools that could help us write code. Now those tools exist. Artificial intelligence helps us write code. At least, for now, it can help us do something boring, such as setting up boilerplate, converting HTML to Markdown, writing and formatting Markdown table syntax, and other repetitive work.
 

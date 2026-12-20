@@ -12,7 +12,8 @@ You do not write the following:
 
 ```html
 <nav aria-label="primary-navigation">
-  <!-- a list of internal links -->
+   
+  <!-- a list of internal links -->
 </nav>
 ```
 
@@ -20,7 +21,8 @@ Do not do that. The value of the `aria-label` is for humans. Instead, write the 
 
 ```html
 <nav aria-label="Primary">
-  <!-- a list of internal links -->
+   
+  <!-- a list of internal links -->
 </nav>
 ```
 

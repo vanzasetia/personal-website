@@ -5,8 +5,8 @@ title: I got banned for helping trans people
 description: I am surprised that someone with a high level of intelligence understands really well what I write. I am not smart like those transgender people who are confused about what is between their legs. But I can try to defend myself.
 date: 2026-07-21
 tags:
- - mind
- - stupidity
+  - mind
+  - stupidity
 copyright:
   year: 2026
 banner: false

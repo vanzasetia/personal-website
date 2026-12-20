@@ -5,13 +5,13 @@ title: Improve your site's accessibility easily
 description: You can make your website accessible easily now. Don't wait.
 date: 2026-06-14
 tags:
- - a11y
- - html
+  - a11y
+  - html
 copyright:
   year: 2026
 ---
 
-Here are things you can do *now* without struggle at all:
+Here are things you can do _now_ without struggle at all:
 
 - Add the `lang` attribute to the `html` element.
 - Keep the viewport `meta` element like the following: `<meta name="viewport" content="width=device-width, initial-scale=1.0">`.

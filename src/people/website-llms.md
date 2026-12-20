@@ -19,7 +19,7 @@ No.
 
 Jim used two of the best programming languages ever: HTML and CSS. That is amazing! I never thought about using HTML and CSS in such a way. Very creative!
 
-Jim did a great job tackling every *JavaScript thought* that came into his mind and replaced it with plain HTML and modern CSS.
+Jim did a great job tackling every _JavaScript thought_ that came into his mind and replaced it with plain HTML and modern CSS.
 
 > Usually I think “Ok, so I’ll have a hamburger icon with a bunch of navigational elements in it, and when it’s clicked you gotta reveal it, etc." And I thought, “What if it’s just a new HTML page?”
 

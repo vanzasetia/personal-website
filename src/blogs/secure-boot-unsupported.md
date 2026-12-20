@@ -4,17 +4,17 @@
 title: Windows 10/11 does not show 'UEFI Firmware Settings'
 description: You are trying to dual-boot your device, but your device does not support UEFI. What does that mean for you?
 date: 2026-07-01
-tags: 'windows 10'
+tags: "windows 10"
 copyright:
   year: 2026
 ---
 
 If you see the following in your **System Information**,
 
-| Item                | Value         |
-|-------------------  |-------------  |
-| BIOS Mode           | Legacy        |
-| Secure Boot State   | Unsupported   |
+| Item              | Value       |
+| ----------------- | ----------- |
+| BIOS Mode         | Legacy      |
+| Secure Boot State | Unsupported |
 
 and you have done **Restart** + [[Shift]], and you have gone to
 

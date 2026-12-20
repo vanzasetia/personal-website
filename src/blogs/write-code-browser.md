@@ -17,7 +17,7 @@ This is an unexpected question from a humble beginner. I never thought about thi
 
 I have read the question and skimmed some of the answers on the page, and here are my reasons for writing code in code editors instead of in a browser:
 
-- With a code editor, you can *edit* your code with the right interface and the most needed functionality that you need to *edit* your code quickly and efficiently.
+- With a code editor, you can _edit_ your code with the right interface and the most needed functionality that you need to _edit_ your code quickly and efficiently.
 - You can add other files such as images, favicons, and so much more.
 - You can use modern tools such as Eleventy to develop a static blog post or JavaScript frameworks in a browser.
 - You will work in a code editor as a professional because you are not going to just have one HTML file with inline CSS, HTML code, and JavaScript.
@@ -32,9 +32,9 @@ I have read the question and skimmed some of the answers on the page, and here a
 - As a beginner, you may not find yourself using TypeScript, [JAMStack](https://jamstack.org/), or any great tools to develop your website. But you will use one of those great tools. Believe me.
 - You need [Node.js](https://nodejs.org/en/) to use `npm` so that you can [use someone else's code](https://www.npmjs.com/) to help you develop powerful websites. Know that you don't need to write everything by yourself.
 - Try developing a blogging website with browser tools only. Imagine now you have 100 posts. Each post is in one HTML file. Now you want to add a link to your social media account on all pages. How do you do that with the browser's tools? Whatever you do, just know that using a browser is not the most efficient and is one of the slowest ways to make changes.
-- Remember that you will be *developing* a website. **You are not just writing code once**, and that's it. No. You need to **keep coming back** and improving the website you are working on.
+- Remember that you will be _developing_ a website. **You are not just writing code once**, and that's it. No. You need to **keep coming back** and improving the website you are working on.
 - Working with others through the browser's tools is impossible.
 
-You do not need to understand every reason that I have mentioned here for now. Just understand that a browser is for trying and checking things out, and a code editor is where you have all the *necessary* tools to write code *efficiently* and *quickly*.
+You do not need to understand every reason that I have mentioned here for now. Just understand that a browser is for trying and checking things out, and a code editor is where you have all the _necessary_ tools to write code _efficiently_ and _quickly_.
 
 Great question. Happy coding!

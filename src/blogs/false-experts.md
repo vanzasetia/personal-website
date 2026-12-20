@@ -29,7 +29,7 @@ The answer from the senior developer is fine. But the question is wrong. There i
 
 The senior developer needs to guide the new developer to ask the right question. Otherwise, the new developer will keep asking bad questions.
 
-When I first learned about web development, I thought about *everything* in a black-and-white way. This means either right or wrong, like JavaScript's boolean. Now I see *some* things—not all—in a spectrum when learning about web development. For example, using the heading elements in chronological order is a must. There are no alternatives. If I use the heading elements in any other way, I am wrong. But using hex code—such as `#ffffff` for white—instead of `hsl` for colors is a matter of preference. If I use hex code, I am not wrong. But people can argue that hex code is abstract for humans. That is fine.
+When I first learned about web development, I thought about _everything_ in a black-and-white way. This means either right or wrong, like JavaScript's boolean. Now I see _some_ things—not all—in a spectrum when learning about web development. For example, using the heading elements in chronological order is a must. There are no alternatives. If I use the heading elements in any other way, I am wrong. But using hex code—such as `#ffffff` for white—instead of `hsl` for colors is a matter of preference. If I use hex code, I am not wrong. But people can argue that hex code is abstract for humans. That is fine.
 
 Specificity is required to make things right or wrong in web development. Without a clear context, the answer will be "It depends." You can make the matter of using `hsl` the right thing if the entire codebase uses `hsl`. Consistency is more important than individual preferences.
 

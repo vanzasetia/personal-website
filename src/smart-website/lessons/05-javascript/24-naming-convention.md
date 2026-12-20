@@ -9,7 +9,9 @@ When you write a name for anything in JavaScript, use `camelCase` because JavaSc
 Moreover, you want to start a function's name with a verb.
 
 ```js
-const sendUserEmail = (user, emailBody) => { /* some code */ }
+const sendUserEmail = (user, emailBody) => {
+  /* some code */
+};
 ```
 
 If you find it hard to name a function, you may make a function to do more than one job. Keep your function small enough so that you can separate each task and name each function easily.
@@ -18,11 +20,11 @@ For example, we need to develop a JavaScript program to validate all the input f
 
 ```js
 const validateUserInputs = (event) => {
-  clearAlertMessages();
-  const areAllUserInputsValid = checkAllUserInputs();
-  if (!areAllUserInputsValid) {
-    event.preventDefault();
- }
+  clearAlertMessages();
+  const areAllUserInputsValid = checkAllUserInputs();
+  if (!areAllUserInputsValid) {
+    event.preventDefault();
+  }
 };
 
 form.addEventListener("submit", validateUserInputs);

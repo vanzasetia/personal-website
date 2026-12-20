@@ -5,8 +5,8 @@ title: The HTML paragraph element is not always for a paragraph
 description: What is the right semantic HTML for a chat bubble? Should I wrap the text "Hi" with an HTML paragraph element? If yes, is "Hi" a paragraph?
 date: 2026-02-18
 tags:
- - html
- - a11y
+  - html
+  - a11y
 copyright:
   year: 2026
 ---

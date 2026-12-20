@@ -5,8 +5,8 @@ title: Clean plate
 description: Do you love wasting your food?
 date: 2025-04-13
 tags:
- - mind
- - motivation
+  - mind
+  - motivation
 copyright:
   year: 2025
 ---

@@ -26,6 +26,7 @@ import { EleventyHtmlBasePlugin } from "@11ty/eleventy";
 import eleventyNavigationPlugin from "@11ty/eleventy-navigation";
 import pluginRss from "@11ty/eleventy-plugin-rss";
 import eleventyAutoCacheBuster from "eleventy-auto-cache-buster";
+
 import latest from "./src/collections/latest.js";
 import opinions from "./src/collections/opinion.js";
 import smartWebsite from "./src/collections/smart-website.js";

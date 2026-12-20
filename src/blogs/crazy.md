@@ -45,7 +45,7 @@ Hold on. That is not enough. Those people also decided to do tongue splitting. T
 
 Just search for [body modification (disturbing content)](https://duckduckgo.com/?q=body+modification&ia=images&iax=images). You will see lots of aliens. If [aliens existed](/blog/alien/), they would look better than those people. Actually, people who do body modification are the real aliens.
 
-[Jessy Kirkpatrick](https://www.dailystar.co.uk/real-life/body-modification-addict-unrecognisable-old-29702158) is a great example that I find easily. She, *sorry*, they, *oh this is wrong*, **she** was looking fine and beautiful. Now she looks like Satan. Actually, Satan looks even better than her. She has successfully become the weirdest woman that I have ever seen. Great job, Jessy.
+[Jessy Kirkpatrick](https://www.dailystar.co.uk/real-life/body-modification-addict-unrecognisable-old-29702158) is a great example that I find easily. She, _sorry_, they, _oh this is wrong_, **she** was looking fine and beautiful. Now she looks like Satan. Actually, Satan looks even better than her. She has successfully become the weirdest woman that I have ever seen. Great job, Jessy.
 
 I can not force other people to stop what they are doing. But, I can say my opinions about what they have done with their body. Let me write this for those who do body modifications: **you are an idiot.**
 
@@ -61,7 +61,7 @@ Homosexual people love to make a victim narrative. They feel intimidated. In fac
 
 Those homosexual people make their own church. Yeah, they make a church for the devil.
 
-I found a stupid article on the internet: [10 Reasons God Loves Gay Christians](https://time.com/2842044/gay-christians/). By reading the title, I said to myself, "Well, there is nothing wrong with being *happy*." But I was wrong for sure.
+I found a stupid article on the internet: [10 Reasons God Loves Gay Christians](https://time.com/2842044/gay-christians/). By reading the title, I said to myself, "Well, there is nothing wrong with being _happy_." But I was wrong for sure.
 
 For your information, the term "gay" referred to "happy" in the past. It was not meant to address a male homosexual person.
 

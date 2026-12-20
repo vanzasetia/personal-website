@@ -5,8 +5,8 @@ title: Christians should control and use artificial intelligence
 description: Mother Miriam encourages Christians to stay away from AI because it is a monster. You may agree or disagree with her. But here is my opinion.
 date: 2026-11-12
 tags:
- - artificial intelligence
- - christianity
+  - artificial intelligence
+  - christianity
 copyright:
   year: 2026
 banner: false
@@ -33,7 +33,7 @@ But I do not agree with her. Although I am sure she does not mean anything bad, 
 
 I do not want Christians to become lazy and get blinded by trusting all answers that come from AI. I want Christians to use it to learn more and understand things more quickly with AI. I want Christians to have a technological advantage and to lead the outputs of all large language models (LLMs).
 
-**If Christians are in control of AI, it will work for the benefit of humanity.** Can you *find* another religion that teaches you to [love your enemies](https://biblehub.com/matthew/5-44.htm)? We do not want AI to be dominantly controlled by terrorists, drug dealers, human traffickers, and [evil people](/blog/crazy/).
+**If Christians are in control of AI, it will work for the benefit of humanity.** Can you _find_ another religion that teaches you to [love your enemies](https://biblehub.com/matthew/5-44.htm)? We do not want AI to be dominantly controlled by terrorists, drug dealers, human traffickers, and [evil people](/blog/crazy/).
 
 - Do you want AI to stop saying "Merry Christmas"?
 - Do you want all LLMs to say "Happy holiday" or "Merry Xmas"?

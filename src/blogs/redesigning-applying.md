@@ -68,7 +68,7 @@ Everything went well at this point. I started updating the HTML from the base la
 
 Once I finished, I made small improvements to some articles. I polished the repository to ensure everything was fine. I added a license notice on each new non-trivial file. I edited the `README` file a bit.
 
-*Voilà*! The update was done.
+_Voilà_! The update was done.
 
 ## Sharing this website with people
 

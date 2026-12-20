@@ -5,9 +5,9 @@ title: I have a stressful Linux journey
 description: Learning about dual-boot, solving unexpected errors, learning new things, and other hard things can be stressful for users who want something that works easily without having to do many searches on the internet. Thanks to GNU/Linux distros. I got a headache.
 date: 2026-07-18
 tags:
- - diary
- - 'windows 10'
- - linux
+  - diary
+  - "windows 10"
+  - linux
 copyright:
   year: 2026
 banner: false
@@ -42,7 +42,7 @@ At first, I searched online for the most lightweight Linux distros, and I found 
 
 I could run Q4OS with KDE Plasma, which I had no idea what that was. All I cared about was that Q4OS would run all applications that I currently used faster than a reasonably optimized Windows 10.
 
-After three days of trying it, I did not feel Q4OS ran faster than Windows 10. I wrote a blog post, *[Windows 10/11 Does Not Show 'UEFI Firmware Settings'](/blog/secure-boot-unsupported/)*, and I did not feel that it was faster than Windows 10.
+After three days of trying it, I did not feel Q4OS ran faster than Windows 10. I wrote a blog post, _[Windows 10/11 Does Not Show 'UEFI Firmware Settings'](/blog/secure-boot-unsupported/)_, and I did not feel that it was faster than Windows 10.
 
 But I did not think that this was normal because I knew there was something called "dual boot." Additionally, I refused to believe that GNU/Linux is slower than Windows 10. Q4OS should be faster. So I decided to learn about dual-booting with the hope that I would not break my computer and would not lose my files.
 

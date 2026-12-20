@@ -31,6 +31,7 @@ import markdownItFootnote from "markdown-it-footnote";
 import markdownItKbd from "markdown-it-kbd";
 import markdownItMark from "markdown-it-mark";
 import markdownItSup from "markdown-it-sup";
+
 import markdownItVideo from "./markdown-it-video.js";
 
 const image =

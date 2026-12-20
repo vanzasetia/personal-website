@@ -15,7 +15,7 @@ Niklas Pivic wrote a blog about technical writing. Niklas focused on technical w
 
 > When I started out, I desperately looked for tips and tricks.
 
-Me too! When I was learning how to write in English—by the way, English is not my native language—I really wanted a guideline to write *well*. I did not and still do not want to write just for the sake of writing. I want to write as best as I can within my limitations.
+Me too! When I was learning how to write in English—by the way, English is not my native language—I really wanted a guideline to write _well_. I did not and still do not want to write just for the sake of writing. I want to write as best as I can within my limitations.
 
 > Style can be defined as a distinct manner of expression.
 

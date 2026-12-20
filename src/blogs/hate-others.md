@@ -5,8 +5,8 @@ title: Do I hate others?
 description: Do I hate transgender people? Do I hate LGBTQIA+ people? Do I even hate Democrats? You are just a step away from the answer.
 date: 2026-06-19
 tags:
- - christianity
- - politic
+  - christianity
+  - politic
 copyright:
   year: 2026
 ---

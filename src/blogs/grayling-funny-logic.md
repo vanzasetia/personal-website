@@ -5,8 +5,8 @@ title: A. C. Grayling has a funny logic that God makes humans commit sins
 description: Everybody likes entertainment. But we are going to laugh and learn together from someone who writes a very thick book but has a low IQ.
 date: 2026-09-03
 tags:
- - philosophy
- - christianity
+  - philosophy
+  - christianity
 copyright:
   year: 2026
 ---
@@ -15,13 +15,13 @@ copyright:
 
 In religious discussion or even debate, we need to understand what the other group of people believes in. I do not know the religion of A. C. Grayling. But I assume that he is an [atheist](/blog/confused-people/).
 
-I do not know him at all. I never met him. I just found his book in a public library several days ago. It is *The History of Philosophy*. The book is very thick. "This guy must be smart," I thought.
+I do not know him at all. I never met him. I just found his book in a public library several days ago. It is _The History of Philosophy_. The book is very thick. "This guy must be smart," I thought.
 
 I randomly opened a page and found the following:
 
 > For contrary to Augustine's claims, this latter makes God the cause of the evils that people commit.
 >
-> —Chapter *Medieval and Renaissance Philosophy*, *The History of Philosophy*, by A. C. Grayling
+> —Chapter _Medieval and Renaissance Philosophy_, _The History of Philosophy_, by A. C. Grayling
 
 I had taken a picture of the page, and I could not write everything here because of copyright. I did not want to get this website taken down because of copyright violation. But I can summarize what he wrote in my own words.
 
@@ -43,11 +43,11 @@ After that, the serpent did not force Adam and Eve to eat the forbidden fruit. T
 
 > But this view is inconsistent with what Augustine has otherwise to accept: that the serpent persuaded Eve and Eve persuaded Adam to eat the forbidden fruit – which means the cause of their sin lay outside them.
 >
-> —Chapter *Medieval and Renaissance Philosophy*, *The History of Philosophy*, by A. C. Grayling
+> —Chapter _Medieval and Renaissance Philosophy_, _The History of Philosophy_, by A. C. Grayling
 
 He clearly wrote the word "persuaded." But he claimed that the cause of their sin was the serpent. He contradicted himself in one sentence. It looks like Grayling has a different definition of the word "persuade" because he may come from a different galaxy. He did not write "force" or "intimidate." He did not use the word "threaten." No. He wrote the word "persuade," and as far as I know, "persuade" means to influence through suggestion or advice.
 
-This means the serpent *tempted* Eve, but it did not force Eve at all. Eve decided to eat the forbidden fruit willingly despite being told by Adam. Adam, in addition to that, did not eat that fruit because the serpent or Eve tied Adam up and made him eat the fruit against his will. He chose to eat it despite knowing God's command directly and despite knowing the consequences. Again, Grayling blamed everything bad that happened on God when God had told Adam not to eat the forbidden fruit.
+This means the serpent _tempted_ Eve, but it did not force Eve at all. Eve decided to eat the forbidden fruit willingly despite being told by Adam. Adam, in addition to that, did not eat that fruit because the serpent or Eve tied Adam up and made him eat the fruit against his will. He chose to eat it despite knowing God's command directly and despite knowing the consequences. Again, Grayling blamed everything bad that happened on God when God had told Adam not to eat the forbidden fruit.
 
 How about this way? If a police officer told you that you should not cross a red light and you got tempted to do it anyway because you were late, for example, do you have the power to choose? If you say you do not have the power of choice because of the penalty, you are an idiot. You are an idiot because you can cross a red light regardless of the rules. In fact, the rules are made because people can do that, and many people still do that even with the penalty. Without rules and penalties, the street would be in chaos because everybody could drive however they wanted. If you say you have the power to choose, that is free will. You decide to either obey or disobey the law.
 

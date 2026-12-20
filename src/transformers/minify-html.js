@@ -23,6 +23,7 @@
  */
 
 import { Buffer } from "node:buffer";
+
 import minifyHtml from "@minify-html/node";
 
 export default function (content, filePath) {

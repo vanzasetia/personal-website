@@ -14,4 +14,4 @@ I hope this new pope shares the truth and [follows only the Bible](/blog/christi
 
 I watched [his speech](https://yewtu.be/watch?v=-0l6HaSMqtI), but I still can not say anything about him.
 
-I *really* hope he will produce good fruit.
+I _really_ hope he will produce good fruit.

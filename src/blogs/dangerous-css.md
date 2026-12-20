@@ -150,7 +150,14 @@ The HTML id attribute is used to programmatically connect two HTML elements. For
 
 ```html
 <label for="email">
-<input id="email" type="email" name="email" autocapitalize="off" autocorrect="off" required>
+  <input
+    id="email"
+    type="email"
+    name="email"
+    autocapitalize="off"
+    autocorrect="off"
+    required
+/>
 ```
 
 You should not write `#email` to select the HTML input element in your CSS. Chances are the email input has the same styling as the other text input elements.

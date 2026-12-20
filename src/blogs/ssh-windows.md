@@ -112,6 +112,7 @@ Follow these steps:
 1. Go to `C:\Users\YOU\.ssh`.
 
    Replace `YOU` with your current profile name.
+
 1. Find the custom filename you typed before.
 
    If your custom filename is `jack`, find `jack` and `jack.pub`.
@@ -146,6 +147,7 @@ To test whether you can connect your SSH key with GitHub, follow these steps:
    ```
 
    Notice that this command refers to a specific SSH key.
+
 1. After you run it, you get the following:
 
    ```bash

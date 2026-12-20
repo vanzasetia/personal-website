@@ -17,7 +17,7 @@ If you think about those numbers, whose life is actually changing? Imagine the i
 
 Anyway, I want to argue that even the most viewed videos are stupid.
 
-I just search plainly "listen to this every day" on YouTube, and I get *[Denzel Washington Motivational Speech](https://www.youtube.com/watch?v=tbnzAVRZ9Xc)* with 69 million views and 1.3 million likes and 35,337 comments by the time I am accessing it.
+I just search plainly "listen to this every day" on YouTube, and I get _[Denzel Washington Motivational Speech](https://www.youtube.com/watch?v=tbnzAVRZ9Xc)_ with 69 million views and 1.3 million likes and 35,337 comments by the time I am accessing it.
 
 > Okay. This can be something.
 >

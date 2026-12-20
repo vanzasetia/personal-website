@@ -5,8 +5,8 @@ title: Alternative text for informative images must be clear
 description: Learn how to write helpful alternative text so your users do not miss your message. Helpful alternative text is for everyone, including users without significant disabilities.
 date: 2026-06-30
 tags:
- - a11y
- - html
+  - a11y
+  - html
 copyright:
   year: 2026
 ---
@@ -19,17 +19,17 @@ Simply, decorative images must have [empty alternative text](/blog/blank-alt/) w
 
 ## Why do you want to write alternative text?
 
-You write alternative text to provide an alternative way for your users to understand *essential* information in an image. Users often read the alternative text when they can not comprehend an image. Some websites, like [Mastodon](https://mastodon.social/@timopixel@pixelfed.social/116837865988811261), are kind enough to allow seeing the alternative text with the image.
+You write alternative text to provide an alternative way for your users to understand _essential_ information in an image. Users often read the alternative text when they can not comprehend an image. Some websites, like [Mastodon](https://mastodon.social/@timopixel@pixelfed.social/116837865988811261), are kind enough to allow seeing the alternative text with the image.
 
 Alternative text also offers an insight into what the author wants to highlight from an image. Sometimes, users fail to understand an image, and alternative text helps them. But it only helps if you write good alternative text.
 
 ## How do you write great alternative text?
 
-Write alternative text for content graphics. Those graphics are part of the content, and without them, your users will lose information. Thus, when those graphics fail to load, alternative text will be visible as an alternative way to understand the graphic. For example, you post a *tweet* with an image of your keyboard. You write the following for your post:
+Write alternative text for content graphics. Those graphics are part of the content, and without them, your users will lose information. Thus, when those graphics fail to load, alternative text will be visible as an alternative way to understand the graphic. For example, you post a _tweet_ with an image of your keyboard. You write the following for your post:
 
 > Hey, folks! I have just bought a new keyboard. It's so cool.
 
-Then, you write alternative text explaining the keyboard. Otherwise, if the image fails to load, your followers will not know that you are buying an RGB keyboard. If that is me, I will just write "An RGB keyboard with black color." Since I am not an expert at the keyboard, I can not add more description. But if you know a lot about the keyboard, you may add more explanation. For example, you write, "MageGee Mini 60% Gaming Keyboard, RGB Backlit 61 Key Ultra-Compact Keyboard, TS91 Ergonomic Waterproof Mechanical Feeling Office Computer Keyboard." (I found *this* randomly.)
+Then, you write alternative text explaining the keyboard. Otherwise, if the image fails to load, your followers will not know that you are buying an RGB keyboard. If that is me, I will just write "An RGB keyboard with black color." Since I am not an expert at the keyboard, I can not add more description. But if you know a lot about the keyboard, you may add more explanation. For example, you write, "MageGee Mini 60% Gaming Keyboard, RGB Backlit 61 Key Ultra-Compact Keyboard, TS91 Ergonomic Waterproof Mechanical Feeling Office Computer Keyboard." (I found _this_ randomly.)
 
 **Make sure that your alternative text is not too long.** You want to provide comparable info when writing alternative text. This means you do not write an essay about your new keyboard inside the `alt` attribute, explaining all its great features. Instead, you ask yourself, "What do I want people to know from the image?" To answer the question accurately, **consider the context**.
 
@@ -41,7 +41,7 @@ Writing great alternative text takes practice. You will make mistakes. I was als
 
 ## What is the most stupid way to write alternative text?
 
-Alternative text *must not* be phrases that
+Alternative text _must not_ be phrases that
 
 - tells the image fails to load; or
 - shows the name of the file.

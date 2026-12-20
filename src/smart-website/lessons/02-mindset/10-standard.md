@@ -16,4 +16,4 @@ You make your website for people. Your website is not for those web testing tool
 
 If people recommend your website to others, do you think a bad Lighthouse score matters? The same goes for the opposite: if your website gets perfect scores on Lighthouse but nobody cares about it, do you think you already have a good website?
 
-As a side note, remember that we are talking about a mindset for developing a *personal website*. No more, no less.
+As a side note, remember that we are talking about a mindset for developing a _personal website_. No more, no less.

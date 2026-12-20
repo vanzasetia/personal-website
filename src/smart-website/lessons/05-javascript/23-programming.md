@@ -6,7 +6,7 @@ title: Learn programming through JavaScript
 
 ## Knowing the fundamentals of programming
 
-Watch [*Introduction to Programming and Computer Science* from freeCodeCamp.org](https://redirect.invidious.io/watch?v=zOjov-2OZ0E) or learn about the fundamentals of programming through articles on the internet. This way, learning JavaScript is easy.
+Watch [_Introduction to Programming and Computer Science_ from freeCodeCamp.org](https://redirect.invidious.io/watch?v=zOjov-2OZ0E) or learn about the fundamentals of programming through articles on the internet. This way, learning JavaScript is easy.
 
 JavaScript or any other programming language is a matter of syntax. The fundamental principles are more or less the same, like variables, functions, and if-else statements. The fundamental principles of human languages are also the same. Human languages have similarities, like the word has no connection with the real thing (for example, the word "chair" has no connection with the physical form of a chair). Programming languages also share common principles among them.
 
@@ -26,6 +26,6 @@ How do you read code? Act as if you are a computer. This means you pretend that 
 
 ## Using JavaScript with care
 
-Do not use your JavaScript skills to destroy the web. *[How I experience the web today](https://how-i-experience-web-today.com/)* includes some of the nasty features that you can make using JavaScript.
+Do not use your JavaScript skills to destroy the web. _[How I experience the web today](https://how-i-experience-web-today.com/)_ includes some of the nasty features that you can make using JavaScript.
 
 Use JavaScript to enhance the web.

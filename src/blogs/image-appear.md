@@ -5,8 +5,8 @@ title: How do I get my image to appear on my webpage?
 description: Well, I can help you with that. But we need to make things specific to understand your problem.
 date: 2026-06-22
 tags:
- - StackOverflow
- - html
+  - StackOverflow
+  - html
 copyright:
   year: 2026
 ---

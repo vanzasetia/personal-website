@@ -5,8 +5,8 @@ title: Readers deserve a better reading experience
 description: Messy websites with lots of links and old-looking design make my reading experience unpleasant. Everyone has their own taste. But I prefer simple, nice, and clean blog designs.
 date: 2026-07-02
 tags:
- - mind
- - design
+  - mind
+  - design
 copyright:
   year: 2026
 ---

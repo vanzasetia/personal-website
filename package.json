@@ -10,7 +10,7 @@
     "clean": "node -e \"fs.rmSync('_site', { recursive: true, force: true })\"",
     "check-links": "check-html-links _site",
     "validate-html": "html-validate ./_site/**/*.html",
-    "format": "biome check --write",
+    "format": "oxfmt",
     "prepare": "husky",
     "sort-css": "postcss ./src/css/style.css --use css-declaration-sorter --replace --no-map"
   },
@@ -33,6 +33,7 @@
     "markdown-it-kbd": "^3.0.0",
     "markdown-it-mark": "^4.0.0",
     "markdown-it-sup": "^2.0.0",
+    "oxfmt": "^0.83.0",
     "postcss": "^8.5.26",
     "postcss-cli": "^11.0.1",
     "reading-time": "^1.5.0",

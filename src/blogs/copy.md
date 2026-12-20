@@ -9,7 +9,7 @@ copyright:
   year: 2024
 ---
 
-A person tells me that sharing a copy of a movie is stealing. The receiver of the gratis copy is a potential customer. This means the producers lose that *potential* income—not their *real* income.
+A person tells me that sharing a copy of a movie is stealing. The receiver of the gratis copy is a potential customer. This means the producers lose that _potential_ income—not their _real_ income.
 
 I disagree with that person. I tell that person about an analogy.
 
