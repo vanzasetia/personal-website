@@ -1609,8 +1609,8 @@ a.badge:hover {
 }
 
 .statistics dt {
-  font-weight: 400;
   font-size: var(--size-step-1);
+  font-weight: 400;
 }
 
 .statistics dl > * + * {
@@ -1723,8 +1723,8 @@ a.badge:hover {
 
 .opinions__item {
   --box-border-color: var(--color-light-shade);
-  position: relative;
   background: var(--color-body-background-highlight);
+  position: relative;
 }
 
 .opinions__title {
@@ -1735,24 +1735,24 @@ a.badge:hover {
 .opinions__meta {
   --cluster-justify-content: space-between;
   --cluster-align-items: center;
+  border-block-start: var(--stroke-weight-light) solid var(--color-light-shade);
   margin-block-start: var(--space-l-xl);
   padding-block-start: var(--gutter);
-  border-block-start: var(--stroke-weight-light) solid var(--color-light-shade);
 }
 
 .opinions__link-page {
+  color: var(--color-primary);
   font-weight: 600;
   text-decoration-color: transparent;
-  color: var(--color-primary);
 }
 
 .opinions__link-page::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  right: 0;
-  left: 0;
   bottom: 0;
+  content: "";
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
 }
 
 .opinions nav ul {
