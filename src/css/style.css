@@ -932,10 +932,14 @@ mark {
 
   background-color: var(--button-background-color);
   border-block-end-width: var(--button-border-block-end-width, 0.15em);
+  border-block-start-width: var(
+    --button-border-width,
+    var(--stroke-weight-light)
+  );
   border-color: var(--button-border-color, var(--color-body-text));
+  border-inline-width: var(--button-border-width, var(--stroke-weight-light));
   border-radius: var(--button-border-radius, 0);
   border-style: var(--button-border-style, solid);
-  border-width: var(--button-border-width, var(--stroke-weight-light));
   color: var(--button-text-color);
   display: var(--button-display, inline-block);
   font-family: var(--button-font-family, var(--font-sans-serif));
@@ -991,7 +995,7 @@ mark {
   --button-border-style: solid;
   --button-border-color: var(--color-body-text);
   --button-font-weight: 400;
-  --button-text-transform: normal;
+  --button-text-transform: none;
   --button-border-block-end-width: var(--button-border-width);
   --button-font-size: var(--size-step-1);
 
@@ -1722,6 +1726,7 @@ a.badge:hover {
 
 .opinions__item {
   --box-border-color: var(--color-light-shade);
+
   background: var(--color-body-background-highlight);
   position: relative;
 }
@@ -1734,6 +1739,7 @@ a.badge:hover {
 .opinions__meta {
   --cluster-justify-content: space-between;
   --cluster-align-items: center;
+
   border-block-start: var(--stroke-weight-light) solid var(--color-light-shade);
   margin-block-start: var(--space-l-xl);
   padding-block-start: var(--gutter);
@@ -1746,12 +1752,9 @@ a.badge:hover {
 }
 
 .opinions__link-page::after {
-  bottom: 0;
   content: "";
-  left: 0;
+  inset: 0;
   position: absolute;
-  right: 0;
-  top: 0;
 }
 
 .opinions nav ul {
