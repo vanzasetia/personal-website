@@ -241,6 +241,9 @@
   color-scheme: dark;
   font-variant-alternates: styleset(disambiguation);
   text-size-adjust: none;
+  caret-color: var(--color-accent);
+  scrollbar-color: var(--color-body-text) transparent;
+  scrollbar-gutter: stable;
 }
 
 @supports (color: color(display-p3 1 1 1)) {
@@ -331,6 +334,16 @@
   margin-block: 0;
 }
 
+:where(a, u, ins, abbr) {
+  text-underline-offset: 1px;
+}
+
+@supports ((-moz-appearance: none)) {
+  :where(a, u, ins, abbr) {
+    text-underline-offset: 2px;
+  }
+}
+
 button,
 h1,
 h2,
@@ -365,7 +378,7 @@ body {
   margin-block: var(--gutter);
   min-height: 100vh;
   overflow-x: hidden;
-  text-rendering: optimizeSpeed;
+  text-rendering: optimizeLegibility;
 }
 
 button,
@@ -1725,7 +1738,7 @@ a.badge:hover {
 }
 
 .opinions__item {
-  --box-border-color: var(--color-light-shade);
+  --box-border-width: 0;
 
   background: var(--color-body-background-highlight);
   position: relative;
