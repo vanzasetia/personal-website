@@ -1507,24 +1507,18 @@ a.badge:hover {
   text-wrap: balance;
 }
 
-.quotes h2 {
-  --color-selection-background: var(--color-body-background);
-  --color-selection-text: var(--color-body-text);
+.transgender-is-self-harm {
+  --box-padding-block: var(--gutter);
+  --box-padding-inline: var(--gutter);
+  --grid-row-gap: var(--gutter);
+  --grid-column-gap: var(--gutter);
+  --flow-space: var(--space-m);
 
-  background-color: var(--color-body-text);
-  color: var(--color-body-background);
-  font-size: var(--size-step-6);
-  text-align: center;
-  text-transform: uppercase;
+  font-size: var(--size-step-1);
 }
 
-.quotes blockquote {
-  background-color: var(--color-body-background-highlight);
-  border: 0;
-  color: var(--color-body-text);
-  font-weight: 700;
-  margin: 0;
-  text-transform: uppercase;
+.transgender-is-self-harm h2 {
+  font-size: var(--size-step-6);
 }
 
 .blog-aside {
