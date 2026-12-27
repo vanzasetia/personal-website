@@ -335,12 +335,12 @@
 }
 
 :where(a, u, ins, abbr) {
-  text-underline-offset: 1px;
+  text-underline-offset: 3px;
 }
 
 @supports ((-moz-appearance: none)) {
   :where(a, u, ins, abbr) {
-    text-underline-offset: 2px;
+    text-underline-offset: 4px;
   }
 }
 
@@ -433,12 +433,12 @@ a {
   color: currentColor;
   text-decoration-color: var(--color-accent);
   text-decoration-skip-ink: auto;
-  text-underline-offset: 0.2ex;
+  text-underline-offset: 0.3ex;
 }
 
 a:not([class]):hover,
 abbr {
-  text-underline-offset: 0.3ex;
+  text-underline-offset: 0.4ex;
 }
 
 abbr {
