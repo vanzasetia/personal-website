@@ -1515,6 +1515,8 @@ a.badge:hover {
 }
 
 .transgender-is-self-harm {
+  --box-border-width: var(--stroke-weight-medium);
+  --box-border-color: var(--color-light-shade);
   --box-padding-block: var(--gutter);
   --box-padding-inline: var(--gutter);
   --grid-row-gap: var(--gutter);
@@ -1525,7 +1527,13 @@ a.badge:hover {
 }
 
 .transgender-is-self-harm h2 {
-  font-size: var(--size-step-6);
+  font-size: var(--size-step-10);
+  line-height: var(--leading-flat);
+}
+
+.transgender-is-self-harm .box {
+  border-radius: var(--border-radius-xs);
+  corner-shape: notch;
 }
 
 .blog-aside {
